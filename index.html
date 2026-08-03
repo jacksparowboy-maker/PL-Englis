@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EPL Club & Roster Explorer 2026/27</title>
+    
+    <!-- CSS Dependencies -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Meta tags for SEO -->
+    <meta name="description" content="พรีเมียร์ลีกฤดูกาลใหม่ 2026/2027: ค้นหาข้อมูลสโมสร โลโก้ และรายชื่อนักเตะพร้อมข้อมูลสถิติ FPL ล่าสุด ในแบบโต้ตอบและสวยงาม">
+    <meta name="keywords" content="Premier League, พรีเมียร์ลีก, นักเตะพรีเมียร์ลีก, สโมสรพรีเมียร์ลีก, 2026, 2027">
+</head>
+<body>
+
+    <!-- App Main Container -->
+    <div class="app-container">
+        
+        <!-- Mobile Header (Visible only on tablets & mobile screens) -->
+        <header class="mobile-header-bar" id="mobileHeader">
+            <div class="logo-container">
+                <img class="logo-icon" src="logos/english-premier-league.6b5b73f0.png" alt="Premier League Logo" style="width: 28px; height: 28px; object-fit: contain;">
+                <span class="logo-text">EPL 2026/27</span>
+            </div>
+            <button class="menu-toggle-btn" id="menuToggle" aria-label="เปิดเมนู">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </header>
+
+        <!-- Sidebar (Aside navigation) -->
+        <aside id="sidebar">
+            <div class="sidebar-header">
+                <div class="logo-container">
+                    <img class="logo-icon" src="logos/english-premier-league.6b5b73f0.png" alt="Premier League Logo" style="width: 32px; height: 32px; object-fit: contain;">
+                    <span class="logo-text">PL English</span>
+                </div>
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" id="teamSearchInput" placeholder="ค้นหาสโมสร...">
+                </div>
+            </div>
+            
+            <!-- Dynamic Team list -->
+            <div class="team-list-container" id="teamList">
+                <!-- Rendered dynamically by JS -->
+            </div>
+
+            <!-- Theme Toggle and Info Footer -->
+            <div class="sidebar-footer">
+                <button class="theme-toggle-btn" id="themeToggleBtn" aria-label="เปลี่ยนโหมดสี">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <div style="font-size: 0.75rem; text-align: right; color: var(--text-muted);">
+                    <div>ฤดูกาล 2026/27</div>
+                    <div>ข้อมูลอย่างเป็นทางการ</div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Workspace Area -->
+        <main class="main-content" id="mainContent">
+            
+            <!-- View Mode Switcher -->
+            <div class="view-switch-nav">
+                <button class="view-switch-btn active" id="switchRosterBtn"><i class="fa-solid fa-users"></i> ข้อมูลนักเตะ</button>
+                <button class="view-switch-btn" id="switchSimulatorBtn"><i class="fa-solid fa-gamepad"></i> จำลองการแข่ง (VS)</button>
+            </div>
+
+            <!-- Hero Banner: Club detailed information -->
+            <section class="hero-banner" id="heroBanner">
+                <div class="club-info-hero">
+                    <img id="clubBadge" class="club-badge-large" src="" alt="Club Logo">
+                    <div class="club-text-details">
+                        <h1 class="club-title" id="clubName">สโมสรฟุตบอล</h1>
+                        <div class="club-subtitles">
+                            <span class="badge-tag highlight" id="clubNickname">ฉายา</span>
+                            <span class="badge-tag" id="clubFounded"><i class="fa-solid fa-calendar-days"></i> ก่อตั้ง: -</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Quick Info Stats Cards in Hero -->
+                <div class="club-stats-hero">
+                    <div class="stat-box-hero manager-box">
+                        <div class="avatar-container-hero">
+                            <img id="clubManagerImg" class="club-avatar-hero" src="" alt="Manager" onerror="this.src='https://upload.wikimedia.org/wikipedia/commons/7/7c/Profile_avatar_placeholder_large.png'">
+                        </div>
+                        <div class="stat-value-hero" id="clubManager">ผู้จัดการทีม</div>
+                        <div class="stat-label-hero">ผู้จัดการทีม</div>
+                    </div>
+                    <div class="stat-box-hero stadium-box">
+                        <div class="thumbnail-container-hero">
+                            <img id="clubStadiumImg" class="club-thumb-hero" src="" alt="Stadium" onerror="this.src='https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/No_image_available.svg/600px-No_image_available.svg.png'">
+                        </div>
+                        <div class="stat-value-hero" id="clubStadium">สนามแข่ง</div>
+                        <div class="stat-label-hero">สนามเหย้า (<span id="clubCapacity">ความจุ</span>)</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Control Bar (Filter tabs & Player Search) -->
+            <section class="controls-bar">
+                <div class="tabs-filters" id="positionFilters">
+                    <button class="tab-btn active" data-position="all">นักเตะทั้งหมด</button>
+                    <button class="tab-btn" data-position="1">ผู้รักษาประตู</button>
+                    <button class="tab-btn" data-position="2">กองหลัง</button>
+                    <button class="tab-btn" data-position="3">กองกลาง</button>
+                    <button class="tab-btn" data-position="4">กองหน้า</button>
+                </div>
+                
+                <div class="player-search-box">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" id="playerSearchInput" placeholder="ค้นหาชื่อนักเตะในทีม...">
+                </div>
+            </section>
+
+            <!-- Player Cards Roster Grid -->
+            <section class="roster-section" id="rosterSection">
+                <div class="roster-grid" id="rosterGrid">
+                    <!-- Cards will be populated dynamically -->
+                </div>
+            </section>
+
+            <!-- Squad Battle / Match Simulator View -->
+            <section class="simulator-section" id="simulatorView" style="display: none;">
+                <div class="simulator-header">
+                    <h2>จำลองการแข่งขันฟุตบอล (EPL VS Simulator)</h2>
+                    <p>จัดทัพ วางแผนการเล่น และวัดขุมกำลังของแต่ละสโมสรในแบบจำลองเสมือนจริง</p>
+                </div>
+                
+                <div style="margin-bottom: 24px; display: flex; gap: 16px; align-items: center; width: fit-content;">
+                    <span style="font-weight: 700; font-size: 0.9rem; color: var(--text-primary);">โหมดการใช้งาน:</span>
+                    <div class="sim-mode-segmented-control">
+                        <label class="sim-mode-segmented-item">
+                            <input type="radio" name="simMode" value="auto" checked style="display: none;">
+                            <span class="sim-mode-segmented-label"><i class="fa-solid fa-robot" style="margin-right: 4px;"></i> จำลองอัตโนมัติ (Auto Sim)</span>
+                        </label>
+                        <label class="sim-mode-segmented-item">
+                            <input type="radio" name="simMode" value="admin" style="display: none;">
+                            <span class="sim-mode-segmented-label"><i class="fa-solid fa-user-gear" style="margin-right: 4px;"></i> รายงานสดด้วยตนเอง (Live Admin)</span>
+                        </label>
+                    </div>
+                </div>
+                
+                <div class="simulator-arena">
+                    <!-- Team A Panel (Left) -->
+                    <div class="sim-team-panel" id="simTeamPanelA">
+                        <div class="sim-team-controls">
+                            <h3>ทีมเหย้า (HOME)</h3>
+                            <select id="simTeamASelect" class="sim-select"></select>
+                            <select id="simFormationASelect" class="sim-select">
+                                <option value="4-3-3">แผน 4-3-3</option>
+                                <option value="4-4-2">แผน 4-4-2</option>
+                                <option value="3-5-2">แผน 3-5-2</option>
+                                <option value="5-3-2">แผน 5-3-2</option>
+                            </select>
+                            <button class="sim-btn secondary" id="simAutoFillA"><i class="fa-solid fa-wand-magic-sparkles"></i> สุ่มจัดทัพ A</button>
+                        </div>
+                        <div class="tactical-pitch" id="tacticalPitchA">
+                            <div class="pitch-center-circle"></div>
+                            <div class="pitch-penalty-area-top"></div>
+                            <div class="pitch-penalty-area-bottom"></div>
+                            <div class="pitch-slots" id="pitchSlotsA"></div>
+                        </div>
+                    </div>
+
+                    <!-- Simulator Control Center (Middle) -->
+                    <div class="sim-control-center">
+                        <div class="vs-badge">VS</div>
+                        <button class="sim-btn primary-pulse" id="startSimulationBtn"><i class="fa-solid fa-play"></i> เริ่มจำลองการแข่ง</button>
+                        <button class="sim-btn" id="simResetBtn"><i class="fa-solid fa-rotate-left"></i> รีเซ็ตทั้งหมด</button>
+                        
+                        <div class="strength-comparison">
+                            <h4>เปรียบเทียบขุมกำลัง</h4>
+                            <div class="strength-bar-row">
+                                <span class="strength-label">ผู้รักษาประตู</span>
+                                <div class="strength-bar-container">
+                                    <div class="strength-bar-left" id="gkBarA" style="width: 50%;">50%</div>
+                                    <div class="strength-bar-right" id="gkBarB" style="width: 50%;">50%</div>
+                                </div>
+                            </div>
+                            <div class="strength-bar-row">
+                                <span class="strength-label">เกมรับ (DEF)</span>
+                                <div class="strength-bar-container">
+                                    <div class="strength-bar-left" id="defBarA" style="width: 50%;">50%</div>
+                                    <div class="strength-bar-right" id="defBarB" style="width: 50%;">50%</div>
+                                </div>
+                            </div>
+                            <div class="strength-bar-row">
+                                <span class="strength-label">แดนกลาง (MID)</span>
+                                <div class="strength-bar-container">
+                                    <div class="strength-bar-left" id="midBarA" style="width: 50%;">50%</div>
+                                    <div class="strength-bar-right" id="midBarB" style="width: 50%;">50%</div>
+                                </div>
+                            </div>
+                            <div class="strength-bar-row">
+                                <span class="strength-label">เกมรุก (FWD)</span>
+                                <div class="strength-bar-container">
+                                    <div class="strength-bar-left" id="fwdBarA" style="width: 50%;">50%</div>
+                                    <div class="strength-bar-right" id="fwdBarB" style="width: 50%;">50%</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Team B Panel (Right) -->
+                    <div class="sim-team-panel" id="simTeamPanelB">
+                        <div class="sim-team-controls">
+                            <h3>ทีมเยือน (AWAY)</h3>
+                            <select id="simTeamBSelect" class="sim-select"></select>
+                            <select id="simFormationBSelect" class="sim-select">
+                                <option value="4-3-3">แผน 4-3-3</option>
+                                <option value="4-4-2">แผน 4-4-2</option>
+                                <option value="3-5-2">แผน 3-5-2</option>
+                                <option value="5-3-2">แผน 5-3-2</option>
+                            </select>
+                            <button class="sim-btn secondary" id="simAutoFillB"><i class="fa-solid fa-wand-magic-sparkles"></i> สุ่มจัดทัพ B</button>
+                        </div>
+                        <div class="tactical-pitch" id="tacticalPitchB">
+                            <div class="pitch-center-circle"></div>
+                            <div class="pitch-penalty-area-top"></div>
+                            <div class="pitch-penalty-area-bottom"></div>
+                            <div class="pitch-slots" id="pitchSlotsB"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+        
+    </div>
+
+    <!-- Floating Comparison Action Banner -->
+    <div class="compare-banner" id="compareBanner">
+        <span class="compare-banner-text"><i class="fa-solid fa-code-compare"></i> เปรียบเทียบผู้เล่น (สูงสุด 2 คน)</span>
+        <div class="compare-banner-slots">
+            <div class="compare-slot" id="slot-0">ว่าง</div>
+            <div class="compare-slot" id="slot-1">ว่าง</div>
+        </div>
+        <button class="compare-btn" id="compareTriggerBtn">เปรียบเทียบตอนนี้</button>
+    </div>
+
+    <!-- Player Comparison Modal Box -->
+    <div class="modal-overlay" id="compareModal">
+        <div class="compare-modal-content">
+            <button class="close-modal-btn" id="closeModalBtn" aria-label="ปิดกล่อง">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <h2 style="font-family: var(--font-heading); font-size: 1.8rem; margin-bottom: 24px; text-align: center;">เปรียบเทียบสถิติ FPL 2026/27</h2>
+            
+            <div class="compare-grid-modal">
+                <!-- Left Player Header -->
+                <div class="compare-player-header" id="compareHeaderLeft">
+                    <img class="compare-player-photo" src="" alt="Player Left">
+                    <div class="compare-player-name">ผู้เล่น 1</div>
+                    <div class="compare-player-team">ทีม</div>
+                </div>
+                
+                <!-- VS Label -->
+                <div class="vs-divider">VS</div>
+                
+                <!-- Right Player Header -->
+                <div class="compare-player-header" id="compareHeaderRight">
+                    <img class="compare-player-photo" src="" alt="Player Right">
+                    <div class="compare-player-name">ผู้เล่น 2</div>
+                    <div class="compare-player-team">ทีม</div>
+                </div>
+                
+                <!-- Comparison Statistics Matrix (Bars generated dynamically by app.js) -->
+                <div class="compare-stats-matrix" id="compareStatsMatrix">
+                    <!-- Dynamic stat rows go here -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Player Selection Modal for Simulator -->
+    <div class="modal-overlay" id="playerSelectModal">
+        <div class="select-modal-content">
+            <button class="close-modal-btn" id="closeSelectModalBtn" aria-label="ปิดกล่อง">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <h3 id="selectModalTitle" style="font-family: var(--font-heading); font-size: 1.5rem; margin-bottom: 16px; text-align: center;">เลือกผู้เล่นตำแหน่ง</h3>
+            <div class="select-search-box" style="margin-bottom: 16px; position: relative;">
+                <i class="fa-solid fa-magnifying-glass" style="position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: var(--text-muted);"></i>
+                <input type="text" id="simPlayerSearchInput" placeholder="ค้นหาผู้เล่น..." style="width: 100%; padding: 10px 10px 10px 36px; border-radius: 8px; border: 1px solid var(--border-color); background: rgba(255,255,255,0.05); color: var(--text-main); font-size: 0.9rem;">
+            </div>
+            <div class="modal-player-list" id="modalPlayerList">
+                <!-- Players loaded dynamically by app.js -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Searchable Goal & Assist Modal -->
+    <div class="modal-overlay" id="adminGoalModal">
+        <div class="select-modal-content" style="max-width: 680px; padding: 24px; background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 20px;">
+            <button class="close-modal-btn" id="closeGoalModalBtn" aria-label="ปิดกล่อง" style="position: absolute; right: 16px; top: 16px; background: none; border: none; font-size: 1.2rem; color: var(--text-secondary); cursor: pointer;">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <h3 style="font-family: var(--font-heading); font-size: 1.3rem; margin-bottom: 16px; text-align: center; color: var(--pl-green);">บันทึกประตู &amp; แอสซิสต์</h3>
+            
+            <div style="display: flex; flex-direction: column; gap: 16px;">
+                <!-- Scorer Field -->
+                <div>
+                    <label style="font-size: 0.8rem; color: var(--text-secondary); font-weight: 700; display: block; margin-bottom: 8px;">1. เลือกคนยิงประตู (Scorer):</label>
+                    <div class="lineup-select-grid" id="goalScorersGrid"></div>
+                </div>
+
+                <!-- Assist Field -->
+                <div>
+                    <label style="font-size: 0.8rem; color: var(--text-secondary); font-weight: 700; display: block; margin-bottom: 8px;">2. เลือกคนแอสซิสต์ (Assist):</label>
+                    <div class="lineup-select-grid" id="goalAssistsGrid"></div>
+                </div>
+
+                <button class="sim-btn primary" id="adminGoalSubmitBtn" style="margin-top: 8px; width: 100%; height: 44px; font-weight: 700;">บันทึกประตู ⚽</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Searchable Card Penalty Modal -->
+    <div class="modal-overlay" id="adminCardModal">
+        <div class="select-modal-content" style="max-width: 680px; padding: 24px; background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 20px;">
+            <button class="close-modal-btn" id="closeCardModalBtn" aria-label="ปิดกล่อง" style="position: absolute; right: 16px; top: 16px; background: none; border: none; font-size: 1.2rem; color: var(--text-secondary); cursor: pointer;">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <h3 style="font-family: var(--font-heading); font-size: 1.3rem; margin-bottom: 16px; text-align: center; color: var(--pl-pink);">บันทึกการคาดโทษ (ใบเหลือง / แดง)</h3>
+            
+            <div style="display: flex; flex-direction: column; gap: 16px;">
+                <!-- Card Type Selector -->
+                <div>
+                    <label style="font-size: 0.8rem; color: var(--text-secondary); font-weight: 700; display: block; margin-bottom: 8px;">1. เลือกประเภทใบเตือน:</label>
+                    <div style="display: flex; gap: 24px; padding: 6px 12px; background: rgba(0,0,0,0.15); border-radius: 10px; width: fit-content; border: 1px solid var(--border-color);">
+                        <label style="display: flex; align-items: center; gap: 8px; cursor: pointer; color: var(--text-primary); font-size: 0.9rem; font-weight: 600;">
+                            <input type="radio" name="adminCardType" value="yellow" checked style="accent-color: #facc15;"> ใบเหลือง 🟨
+                        </label>
+                        <label style="display: flex; align-items: center; gap: 8px; cursor: pointer; color: var(--text-primary); font-size: 0.9rem; font-weight: 600;">
+                            <input type="radio" name="adminCardType" value="red" style="accent-color: #ef4444;"> ใบแดง 🟥
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Player Selector -->
+                <div>
+                    <label style="font-size: 0.8rem; color: var(--text-secondary); font-weight: 700; display: block; margin-bottom: 8px;">2. เลือกผู้เล่นที่โดนคาดโทษ:</label>
+                    <div class="lineup-select-grid" id="cardPlayersGrid"></div>
+                </div>
+
+                <button class="sim-btn primary" id="adminCardSubmitBtn" style="margin-top: 8px; width: 100%; height: 44px; font-weight: 700;">บันทึกใบเตือน 🟨 / 🟥</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Live Match Simulation Overlay -->
+    <div class="modal-overlay" id="matchSimModal">
+        <div class="sim-match-content">
+            <div class="match-modal-header">
+                <div class="live-indicator"><span class="pulse-dot"></span> LIVE</div>
+                <h3 id="simModalTitleText">จำลองผลการแข่งขัน</h3>
+            </div>
+            
+            <div class="sim-match-columns" id="simMatchColumns">
+                <!-- Left Display Column -->
+                <div class="sim-match-display-side">
+                    <!-- Match Score Board -->
+                    <div class="scoreboard-large">
+                        <div class="score-team">
+                            <img id="scoreLogoA" src="" alt="Team A Logo">
+                            <span id="scoreNameA">ทีมเหย้า</span>
+                        </div>
+                        <div class="score-display">
+                            <span id="scoreValA">0</span>
+                            <span class="score-colon">:</span>
+                            <span id="scoreValB">0</span>
+                        </div>
+                        <div class="score-team">
+                            <img id="scoreLogoB" src="" alt="Team B Logo">
+                            <span id="scoreNameB">ทีมเยือน</span>
+                        </div>
+                    </div>
+                    
+                    <div class="match-time-display">นาทีที่: <span id="matchClock">0'</span></div>
+                    
+                    <!-- Match Events Commentary -->
+                    <div class="commentary-ticker" id="commentaryTicker">
+                        <!-- Events go here -->
+                    </div>
+                    
+                    <!-- Match Statistics Comparison (Hidden until finish) -->
+                    <div class="post-match-stats" id="postMatchStats" style="display: none;">
+                        <h4>สถิติการแข่งขัน</h4>
+                        <div class="post-stat-row">
+                            <span id="statA_poss">50%</span>
+                            <span>ครองบอล</span>
+                            <span id="statB_poss">50%</span>
+                        </div>
+                        <div class="post-stat-row">
+                            <span id="statA_shots">0</span>
+                            <span>โอกาสยิง</span>
+                            <span id="statB_shots">0</span>
+                        </div>
+                        <div class="post-stat-row">
+                            <span id="statA_saves">0</span>
+                            <span>ผู้รักษาประตูเซฟ</span>
+                            <span id="statB_saves">0</span>
+                        </div>
+                        <div class="post-stat-row">
+                            <span id="statA_fouls">0</span>
+                            <span>ฟาวล์</span>
+                            <span id="statB_fouls">0</span>
+                        </div>
+                        <div class="post-stat-row">
+                            <span id="statA_yellow">0</span>
+                            <span>ใบเหลือง 🟨</span>
+                            <span id="statB_yellow">0</span>
+                        </div>
+                        <div class="post-stat-row">
+                            <span id="statA_red">0</span>
+                            <span>ใบแดง 🟥</span>
+                            <span id="statB_red">0</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Admin Column -->
+                <div class="match-admin-console" id="matchSimAdminConsole" style="display: none;">
+                    <h4>แผงควบคุมการรายงานสด (Admin Board)</h4>
+                    
+                    <!-- Live Clock Controls -->
+                    <div class="admin-control-section">
+                        <h5>เวลาแข่งขัน</h5>
+                        <div style="display: flex; gap: 8px; align-items: center; margin-bottom: 8px;">
+                            <button class="sim-btn secondary" id="adminClockToggle" style="padding: 8px;"><i class="fa-solid fa-play"></i> เริ่มเวลา</button>
+                            <button class="sim-btn secondary" id="adminClockAdd1" style="padding: 8px;">+1'</button>
+                            <button class="sim-btn secondary" id="adminClockAdd5" style="padding: 8px;">+5'</button>
+                            <button class="sim-btn secondary" id="adminClockReset" style="padding: 8px;"><i class="fa-solid fa-rotate-left"></i> รีเซ็ต</button>
+                        </div>
+                        <div style="display: flex; gap: 8px; align-items: center; margin-top: 6px;">
+                            <span style="font-size: 0.75rem; color: var(--text-secondary);">ตั้งนาที:</span>
+                            <input type="number" id="adminClockInput" min="0" max="99" value="0" style="width: 70px; padding: 6px 10px; border-radius: 6px; border: 1px solid var(--border-color); background: rgba(0,0,0,0.2); color: var(--text-primary); font-size: 0.85rem; text-align: center;">
+                            <button class="sim-btn secondary" id="adminClockSyncBtn" style="padding: 6px 12px; height: 32px; font-size: 0.8rem; width: auto;">ตั้งเวลา</button>
+                        </div>
+                    </div>
+
+                    <!-- Live Score Controls -->
+                    <div class="admin-control-section">
+                        <h5>คะแนน (Score)</h5>
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 8px;">
+                            <div style="display: flex; flex-direction: column; align-items: center; gap: 4px;">
+                                <span style="font-size: 0.72rem; color: var(--text-muted);">ทีมเหย้า</span>
+                                <div style="display: flex; gap: 4px;">
+                                    <button class="sim-btn secondary" id="adminScoreDecA" style="padding: 6px 12px;">-</button>
+                                    <button class="sim-btn secondary" id="adminScoreIncA" style="padding: 6px 12px;">+</button>
+                                </div>
+                            </div>
+                            <div style="display: flex; flex-direction: column; align-items: center; gap: 4px;">
+                                <span style="font-size: 0.72rem; color: var(--text-muted);">ทีมเยือน</span>
+                                <div style="display: flex; gap: 4px;">
+                                    <button class="sim-btn secondary" id="adminScoreDecB" style="padding: 6px 12px;">-</button>
+                                    <button class="sim-btn secondary" id="adminScoreIncB" style="padding: 6px 12px;">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Live Stats Adjusters -->
+                    <div class="admin-control-section">
+                        <h5>สถิติการเล่น</h5>
+                        <div class="admin-slider-row" style="margin-bottom: 8px;">
+                            <span style="font-size: 0.7rem; color: var(--text-muted); display: flex; justify-content: space-between;">
+                                <span>ครองบอล (เหย้า)</span>
+                                <span id="adminPossVal">50%</span>
+                            </span>
+                            <input type="range" id="adminPossSlider" min="10" max="90" value="50" style="width: 100%; accent-color: var(--pl-green); margin-top: 4px;">
+                        </div>
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 8px;">
+                            <div>
+                                <span style="font-size: 0.7rem; color: var(--text-muted);">โอกาสยิง (เหย้า/เยือน)</span>
+                                <div style="display: flex; gap: 4px; margin-top: 4px;">
+                                    <button class="sim-btn secondary" id="adminShotIncA" style="padding: 4px 8px;">H+</button>
+                                    <button class="sim-btn secondary" id="adminShotIncB" style="padding: 4px 8px;">A+</button>
+                                </div>
+                            </div>
+                            <div>
+                                <span style="font-size: 0.7rem; color: var(--text-muted);">เซฟ (เหย้า/เยือน)</span>
+                                <div style="display: flex; gap: 4px; margin-top: 4px;">
+                                    <button class="sim-btn secondary" id="adminSaveIncA" style="padding: 4px 8px;">H+</button>
+                                    <button class="sim-btn secondary" id="adminSaveIncB" style="padding: 4px 8px;">A+</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 8px;">
+                            <div>
+                                <span style="font-size: 0.7rem; color: var(--text-muted);">ฟาวล์ (เหย้า/เยือน)</span>
+                                <div style="display: flex; gap: 4px; margin-top: 4px;">
+                                    <button class="sim-btn secondary" id="adminFoulIncA" style="padding: 4px 8px;">H+</button>
+                                    <button class="sim-btn secondary" id="adminFoulIncB" style="padding: 4px 8px;">A+</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 8px;">
+                            <div>
+                                <span style="font-size: 0.7rem; color: var(--text-muted);">ใบเหลือง 🟨 (เหย้า/เยือน)</span>
+                                <div style="display: flex; gap: 4px; margin-top: 4px;">
+                                    <button class="sim-btn secondary" id="adminYellowIncA" style="padding: 4px 8px;">H+</button>
+                                    <button class="sim-btn secondary" id="adminYellowIncB" style="padding: 4px 8px;">A+</button>
+                                </div>
+                            </div>
+                            <div>
+                                <span style="font-size: 0.7rem; color: var(--text-muted);">ใบแดง 🟥 (เหย้า/เยือน)</span>
+                                <div style="display: flex; gap: 4px; margin-top: 4px;">
+                                    <button class="sim-btn secondary" id="adminRedIncA" style="padding: 4px 8px;">H+</button>
+                                    <button class="sim-btn secondary" id="adminRedIncB" style="padding: 4px 8px;">A+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Custom Commentary Form -->
+                    <div class="admin-control-section" style="margin-top: 12px;">
+                        <h5>คำบรรยายเกมสด</h5>
+                        <div style="display: flex; gap: 8px; margin-top: 4px;">
+                            <input type="text" id="adminCommentaryInput" placeholder="พิมพ์เหตุการณ์..." style="flex: 1; padding: 8px 12px; border-radius: 8px; border: 1px solid var(--border-color); background: rgba(255,255,255,0.05); color: var(--text-main); font-size: 0.85rem;">
+                            <button class="sim-btn primary" id="adminCommentarySend" style="width: fit-content; padding: 8px 16px;">ส่ง</button>
+                        </div>
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px;">
+                            <button class="sim-btn secondary" id="adminQuickGoalA" style="padding: 6px; font-size: 0.75rem;"><i class="fa-solid fa-futbol"></i> โกลเหย้า</button>
+                            <button class="sim-btn secondary" id="adminQuickGoalB" style="padding: 6px; font-size: 0.75rem;"><i class="fa-solid fa-futbol"></i> โกลเยือน</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="match-modal-footer">
+                <button class="sim-btn primary" id="closeMatchSimBtn" disabled>กำลังจำลองการแข่งขัน...</button>
+            </div>
+        </div>
+    </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

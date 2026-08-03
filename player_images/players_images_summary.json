@@ -1,0 +1,5988 @@
+[
+  {
+    "playerId": 1899736,
+    "name": "Andre Harriman-Annous",
+    "team": "Arsenal",
+    "url": "https://img.sofascore.com/api/v1/player/1899736/image",
+    "saved": "andre-harriman-annous.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 846036,
+    "name": "Ben White",
+    "team": "Arsenal",
+    "url": "https://img.sofascore.com/api/v1/player/846036/image",
+    "saved": "ben-white.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1917627,
+    "name": "Brando Bailey-Joseph",
+    "team": "Arsenal",
+    "url": "https://img.sofascore.com/api/v1/player/1917627/image",
+    "saved": "brando-bailey-joseph.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 934235,
+    "name": "Bukayo Saka",
+    "team": "Arsenal",
+    "url": "https://img.sofascore.com/api/v1/player/934235/image",
+    "saved": "bukayo-saka.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1590853,
+    "name": "Ceadach O'Neill",
+    "team": "Arsenal",
+    "url": "https://img.sofascore.com/api/v1/player/1590853/image",
+    "saved": "ceadach-oneill.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 135256,
+    "name": "Christian Nørgaard",
+    "team": "Arsenal",
+    "url": "https://img.sofascore.com/api/v1/player/135256/image",
+    "saved": "christian-nrgaard.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1031259,
+    "name": "Christos Tzolis",
+    "team": "Arsenal",
+    "url": "https://img.sofascore.com/api/v1/player/1031259/image",
+    "saved": "christos-tzolis.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1144630,
+    "name": "Cristhian Mosquera",
+    "team": "Arsenal",
+    "url": "https://img.sofascore.com/api/v1/player/1144630/image",
+    "saved": "cristhian-mosquera.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 581310,
+    "name": "David Raya",
+    "team": "Arsenal",
+    "url": "https://img.sofascore.com/api/v1/player/581310/image",
+    "saved": "david-raya.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 856714,
+    "name": "Declan Rice",
+    "team": "Arsenal",
+    "url": "https://img.sofascore.com/api/v1/player/856714/image",
+    "saved": "declan-rice.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 864921,
+    "name": "Eberechi Eze",
+    "team": "Arsenal",
+    "url": "https://img.sofascore.com/api/v1/player/864921/image",
+    "saved": "eberechi-eze.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1401702,
+    "name": "Ethan Nwaneri",
+    "team": "Arsenal",
+    "url": "https://img.sofascore.com/api/v1/player/1401702/image",
+    "saved": "ethan-nwaneri.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 904835,
+    "name": "Fábio Vieira",
+    "team": "Arsenal",
+    "url": "https://img.sofascore.com/api/v1/player/904835/image",
+    "saved": "fbio-vieira.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 794839,
+    "name": "Gabriel Jesus",
+    "team": "Arsenal",
+    "url": "https://img.sofascore.com/api/v1/player/794839/image",
+    "saved": "gabriel-jesus.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 869792,
+    "name": "Gabriel Magalhães",
+    "team": "Arsenal",
+    "url": "https://img.sofascore.com/api/v1/player/869792/image",
+    "saved": "gabriel-magalhes.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 922573,
+    "name": "Gabriel Martinelli",
+    "team": "Arsenal",
+    "url": "https://img.sofascore.com/api/v1/player/922573/image",
+    "saved": "gabriel-martinelli.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1899739,
+    "name": "Ife Ibrahim",
+    "team": "Arsenal",
+    "url": "https://img.sofascore.com/api/v1/player/1899739/image",
+    "saved": "ife-ibrahim.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 906076,
+    "name": "Illan Meslier",
+    "team": "Arsenal",
+    "url": "https://img.sofascore.com/api/v1/player/906076/image",
+    "saved": "illan-meslier.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1899740,
+    "name": "Jack Porter",
+    "team": "Arsenal",
+    "url": "https://img.sofascore.com/api/v1/player/1899740/image",
+    "saved": "jack-porter.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1471588,
+    "name": "Jaden Dixon",
+    "team": "Arsenal",
+    "url": "https://img.sofascore.com/api/v1/player/1471588/image",
+    "saved": "jaden-dixon.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 958959,
+    "name": "Jurriën Timber",
+    "team": "Arsenal",
+    "url": "https://img.sofascore.com/api/v1/player/958959/image",
+    "saved": "jurrin-timber.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 836705,
+    "name": "Kai Havertz",
+    "team": "Arsenal",
+    "url": "https://img.sofascore.com/api/v1/player/836705/image",
+    "saved": "kai-havertz.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 232422,
+    "name": "Kepa Arrizabalaga",
+    "team": "Arsenal",
+    "url": "https://img.sofascore.com/api/v1/player/232422/image",
+    "saved": "kepa-arrizabalaga.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1842987,
+    "name": "Khari Ranson",
+    "team": "Arsenal",
+    "url": "https://img.sofascore.com/api/v1/player/1842987/image",
+    "saved": "khari-ranson.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1912995,
+    "name": "Marli Salmon",
+    "team": "Arsenal",
+    "url": "https://img.sofascore.com/api/v1/player/1912995/image",
+    "saved": "marli-salmon.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 547410,
+    "name": "Martin Ødegaard",
+    "team": "Arsenal",
+    "url": "https://img.sofascore.com/api/v1/player/547410/image",
+    "saved": "martin-degaard.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 966837,
+    "name": "Martín Zubimendi",
+    "team": "Arsenal",
+    "url": "https://img.sofascore.com/api/v1/player/966837/image",
+    "saved": "martn-zubimendi.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1917626,
+    "name": "Max Dowman",
+    "team": "Arsenal",
+    "url": "https://img.sofascore.com/api/v1/player/1917626/image",
+    "saved": "max-dowman.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 592010,
+    "name": "Mikel Merino",
+    "team": "Arsenal",
+    "url": "https://img.sofascore.com/api/v1/player/592010/image",
+    "saved": "mikel-merino.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1423711,
+    "name": "Myles Lewis-Skelly",
+    "team": "Arsenal",
+    "url": "https://img.sofascore.com/api/v1/player/1423711/image",
+    "saved": "myles-lewis-skelly.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 966547,
+    "name": "Noni Madueke",
+    "team": "Arsenal",
+    "url": "https://img.sofascore.com/api/v1/player/966547/image",
+    "saved": "noni-madueke.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1002837,
+    "name": "Piero Hincapié",
+    "team": "Arsenal",
+    "url": "https://img.sofascore.com/api/v1/player/1002837/image",
+    "saved": "piero-hincapi.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 826139,
+    "name": "Reiss Nelson",
+    "team": "Arsenal",
+    "url": "https://img.sofascore.com/api/v1/player/826139/image",
+    "saved": "reiss-nelson.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 957602,
+    "name": "Riccardo Calafiori",
+    "team": "Arsenal",
+    "url": "https://img.sofascore.com/api/v1/player/957602/image",
+    "saved": "riccardo-calafiori.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1150958,
+    "name": "Tommy Setford",
+    "team": "Arsenal",
+    "url": "https://img.sofascore.com/api/v1/player/1150958/image",
+    "saved": "tommy-setford.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 804508,
+    "name": "Viktor Gyökeres",
+    "team": "Arsenal",
+    "url": "https://img.sofascore.com/api/v1/player/804508/image",
+    "saved": "viktor-gykeres.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 941168,
+    "name": "William Saliba",
+    "team": "Arsenal",
+    "url": "https://img.sofascore.com/api/v1/player/941168/image",
+    "saved": "william-saliba.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1135873,
+    "name": "Alejandro Garnacho",
+    "team": "Aston Villa",
+    "url": "https://img.sofascore.com/api/v1/player/1135873/image",
+    "saved": "alejandro-garnacho.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1631879,
+    "name": "Alysson",
+    "team": "Aston Villa",
+    "url": "https://img.sofascore.com/api/v1/player/1631879/image",
+    "saved": "alysson.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 923973,
+    "name": "Amadou Onana",
+    "team": "Aston Villa",
+    "url": "https://img.sofascore.com/api/v1/player/923973/image",
+    "saved": "amadou-onana.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1532899,
+    "name": "Ben Broggio",
+    "team": "Aston Villa",
+    "url": "https://img.sofascore.com/api/v1/player/1532899/image",
+    "saved": "ben-broggio.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 826204,
+    "name": "Boubacar Kamara",
+    "team": "Aston Villa",
+    "url": "https://img.sofascore.com/api/v1/player/826204/image",
+    "saved": "boubacar-kamara.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1899712,
+    "name": "Bradley Burrowes",
+    "team": "Aston Villa",
+    "url": "https://img.sofascore.com/api/v1/player/1899712/image",
+    "saved": "bradley-burrowes.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 783126,
+    "name": "Emiliano Buendía",
+    "team": "Aston Villa",
+    "url": "https://img.sofascore.com/api/v1/player/783126/image",
+    "saved": "emiliano-buenda.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 158263,
+    "name": "Emiliano Martínez",
+    "team": "Aston Villa",
+    "url": "https://img.sofascore.com/api/v1/player/158263/image",
+    "saved": "emiliano-martnez.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 930245,
+    "name": "Evann Guessand",
+    "team": "Aston Villa",
+    "url": "https://img.sofascore.com/api/v1/player/930245/image",
+    "saved": "evann-guessand.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 827679,
+    "name": "Ezri Konsa",
+    "team": "Aston Villa",
+    "url": "https://img.sofascore.com/api/v1/player/827679/image",
+    "saved": "ezri-konsa.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1398204,
+    "name": "George Hemmings",
+    "team": "Aston Villa",
+    "url": "https://img.sofascore.com/api/v1/player/1398204/image",
+    "saved": "george-hemmings.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 976263,
+    "name": "Ian Maatsen",
+    "team": "Aston Villa",
+    "url": "https://img.sofascore.com/api/v1/player/976263/image",
+    "saved": "ian-maatsen.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1410178,
+    "name": "Jamaldeen Jimoh",
+    "team": "Aston Villa",
+    "url": "https://img.sofascore.com/api/v1/player/1410178/image",
+    "saved": "jamaldeen-jimoh.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1138445,
+    "name": "James Wright",
+    "team": "Aston Villa",
+    "url": "https://img.sofascore.com/api/v1/player/1138445/image",
+    "saved": "james-wright.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1518931,
+    "name": "Johan Manzambi",
+    "team": "Aston Villa",
+    "url": "https://img.sofascore.com/api/v1/player/1518931/image",
+    "saved": "johan-manzambi.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 250223,
+    "name": "John McGinn",
+    "team": "Aston Villa",
+    "url": "https://img.sofascore.com/api/v1/player/250223/image",
+    "saved": "john-mcginn.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1015267,
+    "name": "João Gomes",
+    "team": "Aston Villa",
+    "url": "https://img.sofascore.com/api/v1/player/1015267/image",
+    "saved": "joo-gomes.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1152923,
+    "name": "Kosta Nedeljković",
+    "team": "Aston Villa",
+    "url": "https://img.sofascore.com/api/v1/player/1152923/image",
+    "saved": "kosta-nedeljkovi.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1089388,
+    "name": "Lamare Bogarde",
+    "team": "Aston Villa",
+    "url": "https://img.sofascore.com/api/v1/player/1089388/image",
+    "saved": "lamare-bogarde.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 808590,
+    "name": "Leon Bailey",
+    "team": "Aston Villa",
+    "url": "https://img.sofascore.com/api/v1/player/808590/image",
+    "saved": "leon-bailey.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1104418,
+    "name": "Lino Sousa",
+    "team": "Aston Villa",
+    "url": "https://img.sofascore.com/api/v1/player/1104418/image",
+    "saved": "lino-sousa.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 96538,
+    "name": "Lucas Digne",
+    "team": "Aston Villa",
+    "url": "https://img.sofascore.com/api/v1/player/96538/image",
+    "saved": "lucas-digne.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 100390,
+    "name": "Marco Bizot",
+    "team": "Aston Villa",
+    "url": "https://img.sofascore.com/api/v1/player/100390/image",
+    "saved": "marco-bizot.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 833956,
+    "name": "Matty Cash",
+    "team": "Aston Villa",
+    "url": "https://img.sofascore.com/api/v1/player/833956/image",
+    "saved": "matty-cash.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1944705,
+    "name": "Modou Kéba Cissé",
+    "team": "Aston Villa",
+    "url": "https://img.sofascore.com/api/v1/player/1944705/image",
+    "saved": "modou-kba-ciss.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 555386,
+    "name": "Ollie Watkins",
+    "team": "Aston Villa",
+    "url": "https://img.sofascore.com/api/v1/player/555386/image",
+    "saved": "ollie-watkins.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 864169,
+    "name": "Pau Torres",
+    "team": "Aston Villa",
+    "url": "https://img.sofascore.com/api/v1/player/864169/image",
+    "saved": "pau-torres.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 98435,
+    "name": "Ross Barkley",
+    "team": "Aston Villa",
+    "url": "https://img.sofascore.com/api/v1/player/98435/image",
+    "saved": "ross-barkley.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 996919,
+    "name": "Samuel Iling Junior",
+    "team": "Aston Villa",
+    "url": "https://img.sofascore.com/api/v1/player/996919/image",
+    "saved": "samuel-iling-junior.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1881907,
+    "name": "TJ Carroll",
+    "team": "Aston Villa",
+    "url": "https://img.sofascore.com/api/v1/player/1881907/image",
+    "saved": "tj-carroll.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 610766,
+    "name": "Tammy Abraham",
+    "team": "Aston Villa",
+    "url": "https://img.sofascore.com/api/v1/player/610766/image",
+    "saved": "tammy-abraham.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1117946,
+    "name": "Tommi O'Reilly",
+    "team": "Aston Villa",
+    "url": "https://img.sofascore.com/api/v1/player/1117946/image",
+    "saved": "tommi-oreilly.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 1135879,
+    "name": "Travis Patterson",
+    "team": "Aston Villa",
+    "url": "https://img.sofascore.com/api/v1/player/1135879/image",
+    "saved": "travis-patterson.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 1400655,
+    "name": "Triston Rowe",
+    "team": "Aston Villa",
+    "url": "https://img.sofascore.com/api/v1/player/1400655/image",
+    "saved": "triston-rowe.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 303638,
+    "name": "Tyrone Mings",
+    "team": "Aston Villa",
+    "url": "https://img.sofascore.com/api/v1/player/303638/image",
+    "saved": "tyrone-mings.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 143334,
+    "name": "Victor Lindelöf",
+    "team": "Aston Villa",
+    "url": "https://img.sofascore.com/api/v1/player/143334/image",
+    "saved": "victor-lindelf.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 44566,
+    "name": "Adam Smith",
+    "team": "Bournemouth",
+    "url": "https://img.sofascore.com/api/v1/player/44566/image",
+    "saved": "adam-smith.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 999028,
+    "name": "Adrien Truffert",
+    "team": "Bournemouth",
+    "url": "https://img.sofascore.com/api/v1/player/999028/image",
+    "saved": "adrien-truffert.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1104986,
+    "name": "Alex Scott",
+    "team": "Bournemouth",
+    "url": "https://img.sofascore.com/api/v1/player/1104986/image",
+    "saved": "alex-scott.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1476524,
+    "name": "Alex Tóth",
+    "team": "Bournemouth",
+    "url": "https://img.sofascore.com/api/v1/player/1476524/image",
+    "saved": "alex-tth.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 991478,
+    "name": "Amine Adli",
+    "team": "Bournemouth",
+    "url": "https://img.sofascore.com/api/v1/player/991478/image",
+    "saved": "amine-adli.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 962408,
+    "name": "Bafodé Diakité",
+    "team": "Bournemouth",
+    "url": "https://img.sofascore.com/api/v1/player/962408/image",
+    "saved": "bafod-diakit.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1154861,
+    "name": "Ben Gannon-Doak",
+    "team": "Bournemouth",
+    "url": "https://img.sofascore.com/api/v1/player/1154861/image",
+    "saved": "ben-gannon-doak.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 2007889,
+    "name": "Ben Winterburn",
+    "team": "Bournemouth",
+    "url": "https://img.sofascore.com/api/v1/player/2007889/image",
+    "saved": "ben-winterburn.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 1214988,
+    "name": "Callan McKenna",
+    "team": "Bournemouth",
+    "url": "https://img.sofascore.com/api/v1/player/1214988/image",
+    "saved": "callan-mckenna.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 1861676,
+    "name": "Charlie Stevens",
+    "team": "Bournemouth",
+    "url": "https://img.sofascore.com/api/v1/player/1861676/image",
+    "saved": "charlie-stevens.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1096136,
+    "name": "Daniel Jebbison",
+    "team": "Bournemouth",
+    "url": "https://img.sofascore.com/api/v1/player/1096136/image",
+    "saved": "daniel-jebbison.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 855731,
+    "name": "David Brooks",
+    "team": "Bournemouth",
+    "url": "https://img.sofascore.com/api/v1/player/855731/image",
+    "saved": "david-brooks.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1426228,
+    "name": "Eli Junior Kroupi",
+    "team": "Bournemouth",
+    "url": "https://img.sofascore.com/api/v1/player/1426228/image",
+    "saved": "eli-junior-kroupi.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 336655,
+    "name": "Enes Ünal",
+    "team": "Bournemouth",
+    "url": "https://img.sofascore.com/api/v1/player/336655/image",
+    "saved": "enes-nal.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 998490,
+    "name": "Evanilson",
+    "team": "Bournemouth",
+    "url": "https://img.sofascore.com/api/v1/player/998490/image",
+    "saved": "evanilson.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 19314,
+    "name": "Fraser Forster",
+    "team": "Bournemouth",
+    "url": "https://img.sofascore.com/api/v1/player/19314/image",
+    "saved": "fraser-forster.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 2203578,
+    "name": "Harold William",
+    "team": "Bournemouth",
+    "url": "https://img.sofascore.com/api/v1/player/2203578/image",
+    "saved": "harold-william.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1156586,
+    "name": "James Hill",
+    "team": "Bournemouth",
+    "url": "https://img.sofascore.com/api/v1/player/1156586/image",
+    "saved": "james-hill.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1201520,
+    "name": "Julio Soler",
+    "team": "Bournemouth",
+    "url": "https://img.sofascore.com/api/v1/player/1201520/image",
+    "saved": "julio-soler.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 978150,
+    "name": "Julián Araujo",
+    "team": "Bournemouth",
+    "url": "https://img.sofascore.com/api/v1/player/978150/image",
+    "saved": "julin-araujo.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 851596,
+    "name": "Justin Kluivert",
+    "team": "Bournemouth",
+    "url": "https://img.sofascore.com/api/v1/player/851596/image",
+    "saved": "justin-kluivert.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 548188,
+    "name": "Lewis Cook",
+    "team": "Bournemouth",
+    "url": "https://img.sofascore.com/api/v1/player/548188/image",
+    "saved": "lewis-cook.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 2082108,
+    "name": "Malcom Dacosta",
+    "team": "Bournemouth",
+    "url": "https://img.sofascore.com/api/v1/player/2082108/image",
+    "saved": "malcom-dacosta.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 895576,
+    "name": "Marcus Tavernier",
+    "team": "Bournemouth",
+    "url": "https://img.sofascore.com/api/v1/player/895576/image",
+    "saved": "marcus-tavernier.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1190712,
+    "name": "Matai Akinmboni",
+    "team": "Bournemouth",
+    "url": "https://img.sofascore.com/api/v1/player/1190712/image",
+    "saved": "matai-akinmboni.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 943645,
+    "name": "Max Aarons",
+    "team": "Bournemouth",
+    "url": "https://img.sofascore.com/api/v1/player/943645/image",
+    "saved": "max-aarons.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1464966,
+    "name": "Rayan",
+    "team": "Bournemouth",
+    "url": "https://img.sofascore.com/api/v1/player/1464966/image",
+    "saved": "rayan.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 2023409,
+    "name": "Remy Rees-Dottin",
+    "team": "Bournemouth",
+    "url": "https://img.sofascore.com/api/v1/player/2023409/image",
+    "saved": "remy-rees-dottin.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 322391,
+    "name": "Ryan Christie",
+    "team": "Bournemouth",
+    "url": "https://img.sofascore.com/api/v1/player/322391/image",
+    "saved": "ryan-christie.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 800419,
+    "name": "Tyler Adams",
+    "team": "Bournemouth",
+    "url": "https://img.sofascore.com/api/v1/player/800419/image",
+    "saved": "tyler-adams.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1406130,
+    "name": "Veljko Milosavljević",
+    "team": "Bournemouth",
+    "url": "https://img.sofascore.com/api/v1/player/1406130/image",
+    "saved": "veljko-milosavljevi.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 991001,
+    "name": "Will Dennis",
+    "team": "Bournemouth",
+    "url": "https://img.sofascore.com/api/v1/player/991001/image",
+    "saved": "will-dennis.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1154587,
+    "name": "Álvaro Rodriguez",
+    "team": "Bournemouth",
+    "url": "https://img.sofascore.com/api/v1/player/1154587/image",
+    "saved": "lvaro-rodriguez.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 882604,
+    "name": "Đorđe Petrović",
+    "team": "Bournemouth",
+    "url": "https://img.sofascore.com/api/v1/player/882604/image",
+    "saved": "ore-petrovi.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 966869,
+    "name": "Aaron Hickey",
+    "team": "Brentford",
+    "url": "https://img.sofascore.com/api/v1/player/966869/image",
+    "saved": "aaron-hickey.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1126692,
+    "name": "Antoni Milambo",
+    "team": "Brentford",
+    "url": "https://img.sofascore.com/api/v1/player/1126692/image",
+    "saved": "antoni-milambo.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1500529,
+    "name": "Benjamin Arthur",
+    "team": "Brentford",
+    "url": "https://img.sofascore.com/api/v1/player/1500529/image",
+    "saved": "benjamin-arthur.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1470532,
+    "name": "Benjamin Fredrick",
+    "team": "Brentford",
+    "url": "https://img.sofascore.com/api/v1/player/1470532/image",
+    "saved": "benjamin-fredrick.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 113956,
+    "name": "Callum Wilson",
+    "team": "Brentford",
+    "url": "https://img.sofascore.com/api/v1/player/113956/image",
+    "saved": "callum-wilson.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 827362,
+    "name": "Caoimhin Kelleher",
+    "team": "Brentford",
+    "url": "https://img.sofascore.com/api/v1/player/827362/image",
+    "saved": "caoimhin-kelleher.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1390253,
+    "name": "Conor McManus",
+    "team": "Brentford",
+    "url": "https://img.sofascore.com/api/v1/player/1390253/image",
+    "saved": "conor-mcmanus.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 1106451,
+    "name": "Dango Ouattara",
+    "team": "Brentford",
+    "url": "https://img.sofascore.com/api/v1/player/1106451/image",
+    "saved": "dango-ouattara.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 860205,
+    "name": "Ellery Balcombe",
+    "team": "Brentford",
+    "url": "https://img.sofascore.com/api/v1/player/860205/image",
+    "saved": "ellery-balcombe.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 855864,
+    "name": "Ethan Pinnock",
+    "team": "Brentford",
+    "url": "https://img.sofascore.com/api/v1/player/855864/image",
+    "saved": "ethan-pinnock.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 991604,
+    "name": "Fabio Carvalho",
+    "team": "Brentford",
+    "url": "https://img.sofascore.com/api/v1/player/991604/image",
+    "saved": "fabio-carvalho.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1514747,
+    "name": "Gustavo Nunes",
+    "team": "Brentford",
+    "url": "https://img.sofascore.com/api/v1/player/1514747/image",
+    "saved": "gustavo-nunes.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1005959,
+    "name": "Hákon Rafn Valdimarsson",
+    "team": "Brentford",
+    "url": "https://img.sofascore.com/api/v1/player/1005959/image",
+    "saved": "hkon-rafn-valdimarsson.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1016907,
+    "name": "Igor Thiago",
+    "team": "Brentford",
+    "url": "https://img.sofascore.com/api/v1/player/1016907/image",
+    "saved": "igor-thiago.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1020680,
+    "name": "Jaidon Anthony",
+    "team": "Brentford",
+    "url": "https://img.sofascore.com/api/v1/player/1020680/image",
+    "saved": "jaidon-anthony.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1474198,
+    "name": "Jannik Schuster",
+    "team": "Brentford",
+    "url": "https://img.sofascore.com/api/v1/player/1474198/image",
+    "saved": "jannik-schuster.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1410201,
+    "name": "Jayden Meghoma",
+    "team": "Brentford",
+    "url": "https://img.sofascore.com/api/v1/player/1410201/image",
+    "saved": "jayden-meghoma.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 856260,
+    "name": "Josh Dasilva",
+    "team": "Brentford",
+    "url": "https://img.sofascore.com/api/v1/player/856260/image",
+    "saved": "josh-dasilva.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 1654603,
+    "name": "Joshua Stephenson",
+    "team": "Brentford",
+    "url": "https://img.sofascore.com/api/v1/player/1654603/image",
+    "saved": "joshua-stephenson.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1411132,
+    "name": "Julian Eyestone",
+    "team": "Brentford",
+    "url": "https://img.sofascore.com/api/v1/player/1411132/image",
+    "saved": "julian-eyestone.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1403098,
+    "name": "Kaye Furo",
+    "team": "Brentford",
+    "url": "https://img.sofascore.com/api/v1/player/1403098/image",
+    "saved": "kaye-furo.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 972421,
+    "name": "Keane Lewis-Potter",
+    "team": "Brentford",
+    "url": "https://img.sofascore.com/api/v1/player/972421/image",
+    "saved": "keane-lewis-potter.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1006387,
+    "name": "Kevin Schade",
+    "team": "Brentford",
+    "url": "https://img.sofascore.com/api/v1/player/1006387/image",
+    "saved": "kevin-schade.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1185061,
+    "name": "Kim Ji-Soo",
+    "team": "Brentford",
+    "url": "https://img.sofascore.com/api/v1/player/1185061/image",
+    "saved": "kim-ji-soo.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 576384,
+    "name": "Kristoffer Ajer",
+    "team": "Brentford",
+    "url": "https://img.sofascore.com/api/v1/player/576384/image",
+    "saved": "kristoffer-ajer.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 2248920,
+    "name": "Luka Bentt",
+    "team": "Brentford",
+    "url": "https://img.sofascore.com/api/v1/player/2248920/image",
+    "saved": "luka-bentt.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 799251,
+    "name": "Mathias Jensen",
+    "team": "Brentford",
+    "url": "https://img.sofascore.com/api/v1/player/799251/image",
+    "saved": "mathias-jensen.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1137431,
+    "name": "Michael Kayode",
+    "team": "Brentford",
+    "url": "https://img.sofascore.com/api/v1/player/1137431/image",
+    "saved": "michael-kayode.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 907072,
+    "name": "Mikkel Damsgaard",
+    "team": "Brentford",
+    "url": "https://img.sofascore.com/api/v1/player/907072/image",
+    "saved": "mikkel-damsgaard.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 958916,
+    "name": "Nathan Collins",
+    "team": "Brentford",
+    "url": "https://img.sofascore.com/api/v1/player/958916/image",
+    "saved": "nathan-collins.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 2469397,
+    "name": "Ollie Shield",
+    "team": "Brentford",
+    "url": "https://img.sofascore.com/api/v1/player/2469397/image",
+    "saved": "ollie-shield.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 599128,
+    "name": "Rico Henry",
+    "team": "Brentford",
+    "url": "https://img.sofascore.com/api/v1/player/599128/image",
+    "saved": "rico-henry.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1403143,
+    "name": "Riley Owen",
+    "team": "Brentford",
+    "url": "https://img.sofascore.com/api/v1/player/1403143/image",
+    "saved": "riley-owen.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 924378,
+    "name": "Sepp van den Berg",
+    "team": "Brentford",
+    "url": "https://img.sofascore.com/api/v1/player/924378/image",
+    "saved": "sepp-van-den-berg.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 814873,
+    "name": "Vitaly Janelt",
+    "team": "Brentford",
+    "url": "https://img.sofascore.com/api/v1/player/814873/image",
+    "saved": "vitaly-janelt.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1031258,
+    "name": "Yehor Yarmoliuk",
+    "team": "Brentford",
+    "url": "https://img.sofascore.com/api/v1/player/1031258/image",
+    "saved": "yehor-yarmoliuk.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1518589,
+    "name": "Yunus Konak",
+    "team": "Brentford",
+    "url": "https://img.sofascore.com/api/v1/player/1518589/image",
+    "saved": "yunus-konak.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1138842,
+    "name": "Amario Cozier-Duberry",
+    "team": "Brighton & Hove Albion",
+    "url": "https://img.sofascore.com/api/v1/player/1138842/image",
+    "saved": "amario-cozier-duberry.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 994363,
+    "name": "Bart Verbruggen",
+    "team": "Brighton & Hove Albion",
+    "url": "https://img.sofascore.com/api/v1/player/994363/image",
+    "saved": "bart-verbruggen.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1005800,
+    "name": "Carl Rushworth",
+    "team": "Brighton & Hove Albion",
+    "url": "https://img.sofascore.com/api/v1/player/1005800/image",
+    "saved": "carl-rushworth.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1199043,
+    "name": "Carlos Baleba",
+    "team": "Brighton & Hove Albion",
+    "url": "https://img.sofascore.com/api/v1/player/1199043/image",
+    "saved": "carlos-baleba.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1416535,
+    "name": "Charalampos Kostoulas",
+    "team": "Brighton & Hove Albion",
+    "url": "https://img.sofascore.com/api/v1/player/1416535/image",
+    "saved": "charalampos-kostoulas.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1543802,
+    "name": "Charlie Tasker",
+    "team": "Brighton & Hove Albion",
+    "url": "https://img.sofascore.com/api/v1/player/1543802/image",
+    "saved": "charlie-tasker.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 988333,
+    "name": "Costinha",
+    "team": "Brighton & Hove Albion",
+    "url": "https://img.sofascore.com/api/v1/player/988333/image",
+    "saved": "costinha.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 33902,
+    "name": "Danny Welbeck",
+    "team": "Brighton & Hove Albion",
+    "url": "https://img.sofascore.com/api/v1/player/33902/image",
+    "saved": "danny-welbeck.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1065588,
+    "name": "Diego Gómez",
+    "team": "Brighton & Hove Albion",
+    "url": "https://img.sofascore.com/api/v1/player/1065588/image",
+    "saved": "diego-gmez.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 998928,
+    "name": "Eiran Cashin",
+    "team": "Brighton & Hove Albion",
+    "url": "https://img.sofascore.com/api/v1/player/998928/image",
+    "saved": "eiran-cashin.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 999231,
+    "name": "Evan Ferguson",
+    "team": "Brighton & Hove Albion",
+    "url": "https://img.sofascore.com/api/v1/player/999231/image",
+    "saved": "evan-ferguson.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1117025,
+    "name": "Facundo Buonanotte",
+    "team": "Brighton & Hove Albion",
+    "url": "https://img.sofascore.com/api/v1/player/1117025/image",
+    "saved": "facundo-buonanotte.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 825844,
+    "name": "Ferdi Kadıoğlu",
+    "team": "Brighton & Hove Albion",
+    "url": "https://img.sofascore.com/api/v1/player/825844/image",
+    "saved": "ferdi-kadolu.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1546225,
+    "name": "Freddie Simmonds",
+    "team": "Brighton & Hove Albion",
+    "url": "https://img.sofascore.com/api/v1/player/1546225/image",
+    "saved": "freddie-simmonds.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 946695,
+    "name": "Georginio Rutter",
+    "team": "Brighton & Hove Albion",
+    "url": "https://img.sofascore.com/api/v1/player/946695/image",
+    "saved": "georginio-rutter.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1627806,
+    "name": "Harry Howell",
+    "team": "Brighton & Hove Albion",
+    "url": "https://img.sofascore.com/api/v1/player/1627806/image",
+    "saved": "harry-howell.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1471095,
+    "name": "Ibrahim Osman",
+    "team": "Brighton & Hove Albion",
+    "url": "https://img.sofascore.com/api/v1/player/1471095/image",
+    "saved": "ibrahim-osman.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 842513,
+    "name": "Igor Júlio",
+    "team": "Brighton & Hove Albion",
+    "url": "https://img.sofascore.com/api/v1/player/842513/image",
+    "saved": "igor-jlio.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1142315,
+    "name": "Jack Hinshelwood",
+    "team": "Brighton & Hove Albion",
+    "url": "https://img.sofascore.com/api/v1/player/1142315/image",
+    "saved": "jack-hinshelwood.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 31867,
+    "name": "Jason Steele",
+    "team": "Brighton & Hove Albion",
+    "url": "https://img.sofascore.com/api/v1/player/31867/image",
+    "saved": "jason-steele.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 936849,
+    "name": "Kaoru Mitoma",
+    "team": "Brighton & Hove Albion",
+    "url": "https://img.sofascore.com/api/v1/player/936849/image",
+    "saved": "kaoru-mitoma.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 115365,
+    "name": "Lewis Dunk",
+    "team": "Brighton & Hove Albion",
+    "url": "https://img.sofascore.com/api/v1/player/115365/image",
+    "saved": "lewis-dunk.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1405212,
+    "name": "Luka Vušković",
+    "team": "Brighton & Hove Albion",
+    "url": "https://img.sofascore.com/api/v1/player/1405212/image",
+    "saved": "luka-vukovi.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1568186,
+    "name": "Malick Yalcouyé",
+    "team": "Brighton & Hove Albion",
+    "url": "https://img.sofascore.com/api/v1/player/1568186/image",
+    "saved": "malick-yalcouy.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1149855,
+    "name": "Mark O'Mahony",
+    "team": "Brighton & Hove Albion",
+    "url": "https://img.sofascore.com/api/v1/player/1149855/image",
+    "saved": "mark-omahony.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 959628,
+    "name": "Mats Wieffer",
+    "team": "Brighton & Hove Albion",
+    "url": "https://img.sofascore.com/api/v1/player/959628/image",
+    "saved": "mats-wieffer.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 891829,
+    "name": "Matt O'Riley",
+    "team": "Brighton & Hove Albion",
+    "url": "https://img.sofascore.com/api/v1/player/891829/image",
+    "saved": "matt-oriley.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 997152,
+    "name": "Maxim De Cuyper",
+    "team": "Brighton & Hove Albion",
+    "url": "https://img.sofascore.com/api/v1/player/997152/image",
+    "saved": "maxim-de-cuyper.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 888340,
+    "name": "Michael Svoboda",
+    "team": "Brighton & Hove Albion",
+    "url": "https://img.sofascore.com/api/v1/player/888340/image",
+    "saved": "michael-svoboda.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1899611,
+    "name": "Nehemiah Oriola",
+    "team": "Brighton & Hove Albion",
+    "url": "https://img.sofascore.com/api/v1/player/1899611/image",
+    "saved": "nehemiah-oriola.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 788784,
+    "name": "Olivier Boscagli",
+    "team": "Brighton & Hove Albion",
+    "url": "https://img.sofascore.com/api/v1/player/788784/image",
+    "saved": "olivier-boscagli.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 48480,
+    "name": "Pascal Groß",
+    "team": "Brighton & Hove Albion",
+    "url": "https://img.sofascore.com/api/v1/player/48480/image",
+    "saved": "pascal-gro.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 836675,
+    "name": "Pascal Struijk",
+    "team": "Brighton & Hove Albion",
+    "url": "https://img.sofascore.com/api/v1/player/836675/image",
+    "saved": "pascal-struijk.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1155321,
+    "name": "Stefanos Tzimas",
+    "team": "Brighton & Hove Albion",
+    "url": "https://img.sofascore.com/api/v1/player/1155321/image",
+    "saved": "stefanos-tzimas.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1007073,
+    "name": "Tom McGill",
+    "team": "Brighton & Hove Albion",
+    "url": "https://img.sofascore.com/api/v1/player/1007073/image",
+    "saved": "tom-mcgill.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1167066,
+    "name": "Tom Watson",
+    "team": "Brighton & Hove Albion",
+    "url": "https://img.sofascore.com/api/v1/player/1167066/image",
+    "saved": "tom-watson.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1400106,
+    "name": "Yankuba Minteh",
+    "team": "Brighton & Hove Albion",
+    "url": "https://img.sofascore.com/api/v1/player/1400106/image",
+    "saved": "yankuba-minteh.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1036269,
+    "name": "Yasin Ayari",
+    "team": "Brighton & Hove Albion",
+    "url": "https://img.sofascore.com/api/v1/player/1036269/image",
+    "saved": "yasin-ayari.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 2189496,
+    "name": "Zadok Yohanna",
+    "team": "Brighton & Hove Albion",
+    "url": "https://img.sofascore.com/api/v1/player/2189496/image",
+    "saved": "zadok-yohanna.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1500263,
+    "name": "Aarón Anselmino",
+    "team": "Chelsea",
+    "url": "https://img.sofascore.com/api/v1/player/1500263/image",
+    "saved": "aarn-anselmino.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 827243,
+    "name": "Axel Disasi",
+    "team": "Chelsea",
+    "url": "https://img.sofascore.com/api/v1/player/827243/image",
+    "saved": "axel-disasi.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 904827,
+    "name": "Benoît Badiashile",
+    "team": "Chelsea",
+    "url": "https://img.sofascore.com/api/v1/player/904827/image",
+    "saved": "benot-badiashile.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1035645,
+    "name": "Caleb Wiley",
+    "team": "Chelsea",
+    "url": "https://img.sofascore.com/api/v1/player/1035645/image",
+    "saved": "caleb-wiley.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1125544,
+    "name": "Charlie Holland",
+    "team": "Chelsea",
+    "url": "https://img.sofascore.com/api/v1/player/1125544/image",
+    "saved": "charlie-holland.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 982780,
+    "name": "Cole Palmer",
+    "team": "Chelsea",
+    "url": "https://img.sofascore.com/api/v1/player/982780/image",
+    "saved": "cole-palmer.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1090458,
+    "name": "David Datro Fofana",
+    "team": "Chelsea",
+    "url": "https://img.sofascore.com/api/v1/player/1090458/image",
+    "saved": "david-datro-fofana.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 1485371,
+    "name": "Deivid Washington",
+    "team": "Chelsea",
+    "url": "https://img.sofascore.com/api/v1/player/1485371/image",
+    "saved": "deivid-washington.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1937658,
+    "name": "Denner",
+    "team": "Chelsea",
+    "url": "https://img.sofascore.com/api/v1/player/1937658/image",
+    "saved": "denner.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1110006,
+    "name": "Dário Essugo",
+    "team": "Chelsea",
+    "url": "https://img.sofascore.com/api/v1/player/1110006/image",
+    "saved": "drio-essugo.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1048333,
+    "name": "Emmanuel Emegha",
+    "team": "Chelsea",
+    "url": "https://img.sofascore.com/api/v1/player/1048333/image",
+    "saved": "emmanuel-emegha.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 974505,
+    "name": "Enzo Fernández",
+    "team": "Chelsea",
+    "url": "https://img.sofascore.com/api/v1/player/974505/image",
+    "saved": "enzo-fernndez.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1597265,
+    "name": "Estêvão",
+    "team": "Chelsea",
+    "url": "https://img.sofascore.com/api/v1/player/1597265/image",
+    "saved": "estvo.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 962053,
+    "name": "Filip Jørgensen",
+    "team": "Chelsea",
+    "url": "https://img.sofascore.com/api/v1/player/962053/image",
+    "saved": "filip-jrgensen.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 978787,
+    "name": "Gabriel Słonina",
+    "team": "Chelsea",
+    "url": "https://img.sofascore.com/api/v1/player/978787/image",
+    "saved": "gabriel-sonina.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1402709,
+    "name": "Genesis Antwi",
+    "team": "Chelsea",
+    "url": "https://img.sofascore.com/api/v1/player/1402709/image",
+    "saved": "genesis-antwi.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 1403165,
+    "name": "Geovany Quenda",
+    "team": "Chelsea",
+    "url": "https://img.sofascore.com/api/v1/player/1403165/image",
+    "saved": "geovany-quenda.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1196791,
+    "name": "Ishé Samuels-Smith",
+    "team": "Chelsea",
+    "url": "https://img.sofascore.com/api/v1/player/1196791/image",
+    "saved": "ish-samuels-smith.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 993436,
+    "name": "James Hillson",
+    "team": "Chelsea",
+    "url": "https://img.sofascore.com/api/v1/player/993436/image",
+    "saved": "james-hillson.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1140599,
+    "name": "Jamie Gittens",
+    "team": "Chelsea",
+    "url": "https://img.sofascore.com/api/v1/player/1140599/image",
+    "saved": "jamie-gittens.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1153079,
+    "name": "Jorrel Hato",
+    "team": "Chelsea",
+    "url": "https://img.sofascore.com/api/v1/player/1153079/image",
+    "saved": "jorrel-hato.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1403050,
+    "name": "Josh Acheampong",
+    "team": "Chelsea",
+    "url": "https://img.sofascore.com/api/v1/player/1403050/image",
+    "saved": "josh-acheampong.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 975079,
+    "name": "João Pedro",
+    "team": "Chelsea",
+    "url": "https://img.sofascore.com/api/v1/player/975079/image",
+    "saved": "joo-pedro.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1402736,
+    "name": "Kiano Dyer",
+    "team": "Chelsea",
+    "url": "https://img.sofascore.com/api/v1/player/1402736/image",
+    "saved": "kiano-dyer.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1881891,
+    "name": "Landon Emenalo",
+    "team": "Chelsea",
+    "url": "https://img.sofascore.com/api/v1/player/1881891/image",
+    "saved": "landon-emenalo.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 996911,
+    "name": "Levi Colwill",
+    "team": "Chelsea",
+    "url": "https://img.sofascore.com/api/v1/player/996911/image",
+    "saved": "levi-colwill.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 997087,
+    "name": "Liam Delap",
+    "team": "Chelsea",
+    "url": "https://img.sofascore.com/api/v1/player/997087/image",
+    "saved": "liam-delap.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 996958,
+    "name": "Malo Gusto",
+    "team": "Chelsea",
+    "url": "https://img.sofascore.com/api/v1/player/996958/image",
+    "saved": "malo-gusto.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1154657,
+    "name": "Mamadou Sarr",
+    "team": "Chelsea",
+    "url": "https://img.sofascore.com/api/v1/player/1154657/image",
+    "saved": "mamadou-sarr.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1414933,
+    "name": "Marc Guiu",
+    "team": "Chelsea",
+    "url": "https://img.sofascore.com/api/v1/player/1414933/image",
+    "saved": "marc-guiu.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1397736,
+    "name": "Marco Palestra",
+    "team": "Chelsea",
+    "url": "https://img.sofascore.com/api/v1/player/1397736/image",
+    "saved": "marco-palestra.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 2130951,
+    "name": "Mathis Eboue",
+    "team": "Chelsea",
+    "url": "https://img.sofascore.com/api/v1/player/2130951/image",
+    "saved": "mathis-eboue.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1403054,
+    "name": "Max Merrick",
+    "team": "Chelsea",
+    "url": "https://img.sofascore.com/api/v1/player/1403054/image",
+    "saved": "max-merrick.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 879674,
+    "name": "Maxence Lacroix",
+    "team": "Chelsea",
+    "url": "https://img.sofascore.com/api/v1/player/879674/image",
+    "saved": "maxence-lacroix.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1149148,
+    "name": "Mike Penders",
+    "team": "Chelsea",
+    "url": "https://img.sofascore.com/api/v1/player/1149148/image",
+    "saved": "mike-penders.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 987650,
+    "name": "Moisés Caicedo",
+    "team": "Chelsea",
+    "url": "https://img.sofascore.com/api/v1/player/987650/image",
+    "saved": "moiss-caicedo.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 948261,
+    "name": "Morgan Rogers",
+    "team": "Chelsea",
+    "url": "https://img.sofascore.com/api/v1/player/948261/image",
+    "saved": "morgan-rogers.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 958966,
+    "name": "Mykhailo Mudryk",
+    "team": "Chelsea",
+    "url": "https://img.sofascore.com/api/v1/player/958966/image",
+    "saved": "mykhailo-mudryk.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1085381,
+    "name": "Nicolas Jackson",
+    "team": "Chelsea",
+    "url": "https://img.sofascore.com/api/v1/player/1085381/image",
+    "saved": "nicolas-jackson.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1567897,
+    "name": "Ollie Harrison",
+    "team": "Chelsea",
+    "url": "https://img.sofascore.com/api/v1/player/1567897/image",
+    "saved": "ollie-harrison.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1162083,
+    "name": "Omari Kellyman",
+    "team": "Chelsea",
+    "url": "https://img.sofascore.com/api/v1/player/1162083/image",
+    "saved": "omari-kellyman.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 879349,
+    "name": "Pedro Neto",
+    "team": "Chelsea",
+    "url": "https://img.sofascore.com/api/v1/player/879349/image",
+    "saved": "pedro-neto.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 885908,
+    "name": "Reece James",
+    "team": "Chelsea",
+    "url": "https://img.sofascore.com/api/v1/player/885908/image",
+    "saved": "reece-james.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1913033,
+    "name": "Reggie Walsh",
+    "team": "Chelsea",
+    "url": "https://img.sofascore.com/api/v1/player/1913033/image",
+    "saved": "reggie-walsh.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 920546,
+    "name": "Robert Sánchez",
+    "team": "Chelsea",
+    "url": "https://img.sofascore.com/api/v1/player/920546/image",
+    "saved": "robert-snchez.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1069488,
+    "name": "Roméo Lavia",
+    "team": "Chelsea",
+    "url": "https://img.sofascore.com/api/v1/player/1069488/image",
+    "saved": "romo-lavia.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1861699,
+    "name": "Ryan Kavuma-McQueen",
+    "team": "Chelsea",
+    "url": "https://img.sofascore.com/api/v1/player/1861699/image",
+    "saved": "ryan-kavuma-mcqueen.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1402787,
+    "name": "Shumaira Mheuka",
+    "team": "Chelsea",
+    "url": "https://img.sofascore.com/api/v1/player/1402787/image",
+    "saved": "shumaira-mheuka.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1142130,
+    "name": "Ted Curd",
+    "team": "Chelsea",
+    "url": "https://img.sofascore.com/api/v1/player/1142130/image",
+    "saved": "ted-curd.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1009762,
+    "name": "Teddy Sharman-Lowe",
+    "team": "Chelsea",
+    "url": "https://img.sofascore.com/api/v1/player/1009762/image",
+    "saved": "teddy-sharman-lowe.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 352668,
+    "name": "Tosin Adarabioyo",
+    "team": "Chelsea",
+    "url": "https://img.sofascore.com/api/v1/player/352668/image",
+    "saved": "tosin-adarabioyo.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 826134,
+    "name": "Trevoh Chalobah",
+    "team": "Chelsea",
+    "url": "https://img.sofascore.com/api/v1/player/826134/image",
+    "saved": "trevoh-chalobah.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 923894,
+    "name": "Wesley Fofana",
+    "team": "Chelsea",
+    "url": "https://img.sofascore.com/api/v1/player/923894/image",
+    "saved": "wesley-fofana.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 999276,
+    "name": "Aurèle Amenda",
+    "team": "Coventry City",
+    "url": "https://img.sofascore.com/api/v1/player/999276/image",
+    "saved": "aurle-amenda.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 216590,
+    "name": "Ben Wilson",
+    "team": "Coventry City",
+    "url": "https://img.sofascore.com/api/v1/player/216590/image",
+    "saved": "ben-wilson.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1033352,
+    "name": "Bobby Thomas",
+    "team": "Coventry City",
+    "url": "https://img.sofascore.com/api/v1/player/1033352/image",
+    "saved": "bobby-thomas.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 846061,
+    "name": "Brandon Thomas-Asante",
+    "team": "Coventry City",
+    "url": "https://img.sofascore.com/api/v1/player/846061/image",
+    "saved": "brandon-thomas-asante.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 991614,
+    "name": "Ellis Simms",
+    "team": "Coventry City",
+    "url": "https://img.sofascore.com/api/v1/player/991614/image",
+    "saved": "ellis-simms.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 861315,
+    "name": "Ephron Mason-Clark",
+    "team": "Coventry City",
+    "url": "https://img.sofascore.com/api/v1/player/861315/image",
+    "saved": "ephron-mason-clark.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 885864,
+    "name": "Frank Onyeka",
+    "team": "Coventry City",
+    "url": "https://img.sofascore.com/api/v1/player/885864/image",
+    "saved": "frank-onyeka.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 2318050,
+    "name": "George Shepherd",
+    "team": "Coventry City",
+    "url": "https://img.sofascore.com/api/v1/player/2318050/image",
+    "saved": "george-shepherd.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 818391,
+    "name": "Haji Wright",
+    "team": "Coventry City",
+    "url": "https://img.sofascore.com/api/v1/player/818391/image",
+    "saved": "haji-wright.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 979565,
+    "name": "Jack Rudoni",
+    "team": "Coventry City",
+    "url": "https://img.sofascore.com/api/v1/player/979565/image",
+    "saved": "jack-rudoni.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1142326,
+    "name": "Jahnoah Markelo",
+    "team": "Coventry City",
+    "url": "https://img.sofascore.com/api/v1/player/1142326/image",
+    "saved": "jahnoah-markelo.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 103115,
+    "name": "Jake Bidwell",
+    "team": "Coventry City",
+    "url": "https://img.sofascore.com/api/v1/player/103115/image",
+    "saved": "jake-bidwell.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 791985,
+    "name": "Jay DaSilva",
+    "team": "Coventry City",
+    "url": "https://img.sofascore.com/api/v1/player/791985/image",
+    "saved": "jay-dasilva.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 859763,
+    "name": "Joel Latibeaudiere",
+    "team": "Coventry City",
+    "url": "https://img.sofascore.com/api/v1/player/859763/image",
+    "saved": "joel-latibeaudiere.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 944245,
+    "name": "Josh Eccles",
+    "team": "Coventry City",
+    "url": "https://img.sofascore.com/api/v1/player/944245/image",
+    "saved": "josh-eccles.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1521381,
+    "name": "Kai Andrews",
+    "team": "Coventry City",
+    "url": "https://img.sofascore.com/api/v1/player/1521381/image",
+    "saved": "kai-andrews.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 1099074,
+    "name": "Kaine Kesler-Hayden",
+    "team": "Coventry City",
+    "url": "https://img.sofascore.com/api/v1/player/1099074/image",
+    "saved": "kaine-kesler-hayden.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 921006,
+    "name": "Liam Kitching",
+    "team": "Coventry City",
+    "url": "https://img.sofascore.com/api/v1/player/921006/image",
+    "saved": "liam-kitching.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 1004505,
+    "name": "Loum Tchaouna",
+    "team": "Coventry City",
+    "url": "https://img.sofascore.com/api/v1/player/1004505/image",
+    "saved": "loum-tchaouna.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 893478,
+    "name": "Luke Woolfenden",
+    "team": "Coventry City",
+    "url": "https://img.sofascore.com/api/v1/player/893478/image",
+    "saved": "luke-woolfenden.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 340713,
+    "name": "Matt Grimes",
+    "team": "Coventry City",
+    "url": "https://img.sofascore.com/api/v1/player/340713/image",
+    "saved": "matt-grimes.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 1089161,
+    "name": "Miguel Ángel Brau",
+    "team": "Coventry City",
+    "url": "https://img.sofascore.com/api/v1/player/1089161/image",
+    "saved": "miguel-ngel-brau.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 948723,
+    "name": "Milan van Ewijk",
+    "team": "Coventry City",
+    "url": "https://img.sofascore.com/api/v1/player/948723/image",
+    "saved": "milan-van-ewijk.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 984582,
+    "name": "Oliver Dovin",
+    "team": "Coventry City",
+    "url": "https://img.sofascore.com/api/v1/player/984582/image",
+    "saved": "oliver-dovin.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 1637685,
+    "name": "Oscar Varney",
+    "team": "Coventry City",
+    "url": "https://img.sofascore.com/api/v1/player/1637685/image",
+    "saved": "oscar-varney.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 995962,
+    "name": "Raphael Rodrigues",
+    "team": "Coventry City",
+    "url": "https://img.sofascore.com/api/v1/player/995962/image",
+    "saved": "raphael-rodrigues.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 978927,
+    "name": "Tatsuhiro Sakamoto",
+    "team": "Coventry City",
+    "url": "https://img.sofascore.com/api/v1/player/978927/image",
+    "saved": "tatsuhiro-sakamoto.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 837011,
+    "name": "Victor Torp",
+    "team": "Coventry City",
+    "url": "https://img.sofascore.com/api/v1/player/837011/image",
+    "saved": "victor-torp.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 1109771,
+    "name": "Adam Wharton",
+    "team": "Crystal Palace",
+    "url": "https://img.sofascore.com/api/v1/player/1109771/image",
+    "saved": "adam-wharton.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1799984,
+    "name": "Asher Agbinone",
+    "team": "Crystal Palace",
+    "url": "https://img.sofascore.com/api/v1/player/1799984/image",
+    "saved": "asher-agbinone.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 357584,
+    "name": "Borna Sosa",
+    "team": "Crystal Palace",
+    "url": "https://img.sofascore.com/api/v1/player/357584/image",
+    "saved": "borna-sosa.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1085180,
+    "name": "Brennan Johnson",
+    "team": "Crystal Palace",
+    "url": "https://img.sofascore.com/api/v1/player/1085180/image",
+    "saved": "brennan-johnson.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1465401,
+    "name": "Caleb Kporha",
+    "team": "Crystal Palace",
+    "url": "https://img.sofascore.com/api/v1/player/1465401/image",
+    "saved": "caleb-kporha.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1064218,
+    "name": "Chadi Riad",
+    "team": "Crystal Palace",
+    "url": "https://img.sofascore.com/api/v1/player/1064218/image",
+    "saved": "chadi-riad.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 906047,
+    "name": "Cheick Doucouré",
+    "team": "Crystal Palace",
+    "url": "https://img.sofascore.com/api/v1/player/906047/image",
+    "saved": "cheick-doucour.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 931844,
+    "name": "Chris Richards",
+    "team": "Crystal Palace",
+    "url": "https://img.sofascore.com/api/v1/player/931844/image",
+    "saved": "chris-richards.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1884145,
+    "name": "Christantus Uche",
+    "team": "Crystal Palace",
+    "url": "https://img.sofascore.com/api/v1/player/1884145/image",
+    "saved": "christantus-uche.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 794338,
+    "name": "Daichi Kamada",
+    "team": "Crystal Palace",
+    "url": "https://img.sofascore.com/api/v1/player/794338/image",
+    "saved": "daichi-kamada.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 870360,
+    "name": "Daniel Muñoz",
+    "team": "Crystal Palace",
+    "url": "https://img.sofascore.com/api/v1/player/870360/image",
+    "saved": "daniel-muoz.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1212155,
+    "name": "David Ozoh",
+    "team": "Crystal Palace",
+    "url": "https://img.sofascore.com/api/v1/player/1212155/image",
+    "saved": "david-ozoh.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1899540,
+    "name": "Dean Benamar",
+    "team": "Crystal Palace",
+    "url": "https://img.sofascore.com/api/v1/player/1899540/image",
+    "saved": "dean-benamar.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 788134,
+    "name": "Dean Henderson",
+    "team": "Crystal Palace",
+    "url": "https://img.sofascore.com/api/v1/player/788134/image",
+    "saved": "dean-henderson.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 858194,
+    "name": "Eddie Nketiah",
+    "team": "Crystal Palace",
+    "url": "https://img.sofascore.com/api/v1/player/858194/image",
+    "saved": "eddie-nketiah.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1899553,
+    "name": "George King",
+    "team": "Crystal Palace",
+    "url": "https://img.sofascore.com/api/v1/player/1899553/image",
+    "saved": "george-king.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 845286,
+    "name": "Ismaïla Sarr",
+    "team": "Crystal Palace",
+    "url": "https://img.sofascore.com/api/v1/player/845286/image",
+    "saved": "ismala-sarr.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1471671,
+    "name": "Jaydee Canvot",
+    "team": "Crystal Palace",
+    "url": "https://img.sofascore.com/api/v1/player/1471671/image",
+    "saved": "jaydee-canvot.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 848276,
+    "name": "Jean-Philippe Mateta",
+    "team": "Crystal Palace",
+    "url": "https://img.sofascore.com/api/v1/player/848276/image",
+    "saved": "jean-philippe-mateta.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 355796,
+    "name": "Jefferson Lerma",
+    "team": "Crystal Palace",
+    "url": "https://img.sofascore.com/api/v1/player/355796/image",
+    "saved": "jefferson-lerma.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1101362,
+    "name": "Jesurun Rak-Sakyi",
+    "team": "Crystal Palace",
+    "url": "https://img.sofascore.com/api/v1/player/1101362/image",
+    "saved": "jesurun-rak-sakyi.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1134718,
+    "name": "Joe Whitworth",
+    "team": "Crystal Palace",
+    "url": "https://img.sofascore.com/api/v1/player/1134718/image",
+    "saved": "joe-whitworth.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 2007717,
+    "name": "Joel Drakes-Thomas",
+    "team": "Crystal Palace",
+    "url": "https://img.sofascore.com/api/v1/player/2007717/image",
+    "saved": "joel-drakes-thomas.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1084311,
+    "name": "Justin Devenny",
+    "team": "Crystal Palace",
+    "url": "https://img.sofascore.com/api/v1/player/1084311/image",
+    "saved": "justin-devenny.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 876599,
+    "name": "Jørgen Strand Larsen",
+    "team": "Crystal Palace",
+    "url": "https://img.sofascore.com/api/v1/player/876599/image",
+    "saved": "jrgen-strand-larsen.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1185603,
+    "name": "Kaden Rodney",
+    "team": "Crystal Palace",
+    "url": "https://img.sofascore.com/api/v1/player/1185603/image",
+    "saved": "kaden-rodney.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1116593,
+    "name": "Matheus França",
+    "team": "Crystal Palace",
+    "url": "https://img.sofascore.com/api/v1/player/1116593/image",
+    "saved": "matheus-frana.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 581610,
+    "name": "Remi Matthews",
+    "team": "Crystal Palace",
+    "url": "https://img.sofascore.com/api/v1/player/581610/image",
+    "saved": "remi-matthews.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1469007,
+    "name": "Rio Cardines",
+    "team": "Crystal Palace",
+    "url": "https://img.sofascore.com/api/v1/player/1469007/image",
+    "saved": "rio-cardines.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1438837,
+    "name": "Romain Esse",
+    "team": "Crystal Palace",
+    "url": "https://img.sofascore.com/api/v1/player/1438837/image",
+    "saved": "romain-esse.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 988275,
+    "name": "Tyrick Mitchell",
+    "team": "Crystal Palace",
+    "url": "https://img.sofascore.com/api/v1/player/988275/image",
+    "saved": "tyrick-mitchell.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 249859,
+    "name": "Walter Benítez",
+    "team": "Crystal Palace",
+    "url": "https://img.sofascore.com/api/v1/player/249859/image",
+    "saved": "walter-bentez.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 193554,
+    "name": "Will Hughes",
+    "team": "Crystal Palace",
+    "url": "https://img.sofascore.com/api/v1/player/193554/image",
+    "saved": "will-hughes.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 984624,
+    "name": "Yéremy Pino",
+    "team": "Crystal Palace",
+    "url": "https://img.sofascore.com/api/v1/player/984624/image",
+    "saved": "yremy-pino.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1500620,
+    "name": "Zach Marsh",
+    "team": "Crystal Palace",
+    "url": "https://img.sofascore.com/api/v1/player/1500620/image",
+    "saved": "zach-marsh.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 859773,
+    "name": "Óscar Mingueza",
+    "team": "Crystal Palace",
+    "url": "https://img.sofascore.com/api/v1/player/859773/image",
+    "saved": "scar-mingueza.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1466124,
+    "name": "Adam Aznou",
+    "team": "Everton",
+    "url": "https://img.sofascore.com/api/v1/player/1466124/image",
+    "saved": "adam-aznou.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 987489,
+    "name": "Beto",
+    "team": "Everton",
+    "url": "https://img.sofascore.com/api/v1/player/987489/image",
+    "saved": "beto.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1481988,
+    "name": "Braiden Graham",
+    "team": "Everton",
+    "url": "https://img.sofascore.com/api/v1/player/1481988/image",
+    "saved": "braiden-graham.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 1017392,
+    "name": "Carlos Alcaraz",
+    "team": "Everton",
+    "url": "https://img.sofascore.com/api/v1/player/1017392/image",
+    "saved": "carlos-alcaraz.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 935543,
+    "name": "Dwight McNeil",
+    "team": "Everton",
+    "url": "https://img.sofascore.com/api/v1/player/935543/image",
+    "saved": "dwight-mcneil.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1144949,
+    "name": "Elijah Campbell",
+    "team": "Everton",
+    "url": "https://img.sofascore.com/api/v1/player/1144949/image",
+    "saved": "elijah-campbell.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 1627560,
+    "name": "Harrison Armstrong",
+    "team": "Everton",
+    "url": "https://img.sofascore.com/api/v1/player/1627560/image",
+    "saved": "harrison-armstrong.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1008471,
+    "name": "Hayden Hackney",
+    "team": "Everton",
+    "url": "https://img.sofascore.com/api/v1/player/1008471/image",
+    "saved": "hayden-hackney.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 914309,
+    "name": "Iliman Ndiaye",
+    "team": "Everton",
+    "url": "https://img.sofascore.com/api/v1/player/914309/image",
+    "saved": "iliman-ndiaye.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 998253,
+    "name": "Jake O'Brien",
+    "team": "Everton",
+    "url": "https://img.sofascore.com/api/v1/player/998253/image",
+    "saved": "jake-obrien.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 927361,
+    "name": "James Garner",
+    "team": "Everton",
+    "url": "https://img.sofascore.com/api/v1/player/927361/image",
+    "saved": "james-garner.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 145188,
+    "name": "James Tarkowski",
+    "team": "Everton",
+    "url": "https://img.sofascore.com/api/v1/player/145188/image",
+    "saved": "james-tarkowski.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 979563,
+    "name": "Jarrad Branthwaite",
+    "team": "Everton",
+    "url": "https://img.sofascore.com/api/v1/player/979563/image",
+    "saved": "jarrad-branthwaite.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 138530,
+    "name": "Jordan Pickford",
+    "team": "Everton",
+    "url": "https://img.sofascore.com/api/v1/player/138530/image",
+    "saved": "jordan-pickford.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 861970,
+    "name": "Kiernan Dewsbury-Hall",
+    "team": "Everton",
+    "url": "https://img.sofascore.com/api/v1/player/861970/image",
+    "saved": "kiernan-dewsbury-hall.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1861705,
+    "name": "Malik Olayiwola",
+    "team": "Everton",
+    "url": "https://img.sofascore.com/api/v1/player/1861705/image",
+    "saved": "malik-olayiwola.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 856720,
+    "name": "Mark Travers",
+    "team": "Everton",
+    "url": "https://img.sofascore.com/api/v1/player/856720/image",
+    "saved": "mark-travers.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1064082,
+    "name": "Merlin Röhl",
+    "team": "Everton",
+    "url": "https://img.sofascore.com/api/v1/player/1064082/image",
+    "saved": "merlin-rhl.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 110846,
+    "name": "Michael Keane",
+    "team": "Everton",
+    "url": "https://img.sofascore.com/api/v1/player/110846/image",
+    "saved": "michael-keane.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1020141,
+    "name": "Nathan Patterson",
+    "team": "Everton",
+    "url": "https://img.sofascore.com/api/v1/player/1020141/image",
+    "saved": "nathan-patterson.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1395746,
+    "name": "Thierno Barry",
+    "team": "Everton",
+    "url": "https://img.sofascore.com/api/v1/player/1395746/image",
+    "saved": "thierno-barry.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1085950,
+    "name": "Tim Iroegbunam",
+    "team": "Everton",
+    "url": "https://img.sofascore.com/api/v1/player/1085950/image",
+    "saved": "tim-iroegbunam.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 603922,
+    "name": "Tom King",
+    "team": "Everton",
+    "url": "https://img.sofascore.com/api/v1/player/603922/image",
+    "saved": "tom-king.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1174472,
+    "name": "Tyler Dibling",
+    "team": "Everton",
+    "url": "https://img.sofascore.com/api/v1/player/1174472/image",
+    "saved": "tyler-dibling.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1403061,
+    "name": "Tyrique George",
+    "team": "Everton",
+    "url": "https://img.sofascore.com/api/v1/player/1403061/image",
+    "saved": "tyrique-george.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 876643,
+    "name": "Vitaliy Mykolenko",
+    "team": "Everton",
+    "url": "https://img.sofascore.com/api/v1/player/876643/image",
+    "saved": "vitaliy-mykolenko.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 352770,
+    "name": "Alex Iwobi",
+    "team": "Fulham",
+    "url": "https://img.sofascore.com/api/v1/player/352770/image",
+    "saved": "alex-iwobi.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 803174,
+    "name": "Antonee Robinson",
+    "team": "Fulham",
+    "url": "https://img.sofascore.com/api/v1/player/803174/image",
+    "saved": "antonee-robinson.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 123207,
+    "name": "Benjamin Lecomte",
+    "team": "Fulham",
+    "url": "https://img.sofascore.com/api/v1/player/123207/image",
+    "saved": "benjamin-lecomte.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 103335,
+    "name": "Bernd Leno",
+    "team": "Fulham",
+    "url": "https://img.sofascore.com/api/v1/player/103335/image",
+    "saved": "bernd-leno.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 861972,
+    "name": "Calvin Bassey",
+    "team": "Fulham",
+    "url": "https://img.sofascore.com/api/v1/player/861972/image",
+    "saved": "calvin-bassey.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 867445,
+    "name": "Emile Smith Rowe",
+    "team": "Fulham",
+    "url": "https://img.sofascore.com/api/v1/player/867445/image",
+    "saved": "emile-smith-rowe.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 365802,
+    "name": "Harrison Reed",
+    "team": "Fulham",
+    "url": "https://img.sofascore.com/api/v1/player/365802/image",
+    "saved": "harrison-reed.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 362682,
+    "name": "Joachim Andersen",
+    "team": "Fulham",
+    "url": "https://img.sofascore.com/api/v1/player/362682/image",
+    "saved": "joachim-andersen.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1503757,
+    "name": "Jonah Kusi-Asare",
+    "team": "Fulham",
+    "url": "https://img.sofascore.com/api/v1/player/1503757/image",
+    "saved": "jonah-kusi-asare.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 868715,
+    "name": "Jorge Cuenca",
+    "team": "Fulham",
+    "url": "https://img.sofascore.com/api/v1/player/868715/image",
+    "saved": "jorge-cuenca.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1546231,
+    "name": "Joshua King",
+    "team": "Fulham",
+    "url": "https://img.sofascore.com/api/v1/player/1546231/image",
+    "saved": "joshua-king.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 190877,
+    "name": "Kenny Tete",
+    "team": "Fulham",
+    "url": "https://img.sofascore.com/api/v1/player/190877/image",
+    "saved": "kenny-tete.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1112879,
+    "name": "Kevin",
+    "team": "Fulham",
+    "url": "https://img.sofascore.com/api/v1/player/1112879/image",
+    "saved": "kevin.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1134729,
+    "name": "Luke Harris",
+    "team": "Fulham",
+    "url": "https://img.sofascore.com/api/v1/player/1134729/image",
+    "saved": "luke-harris.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 1461519,
+    "name": "Matthew Max Dibley-Dias",
+    "team": "Fulham",
+    "url": "https://img.sofascore.com/api/v1/player/1461519/image",
+    "saved": "matthew-max-dibley-dias.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 1065216,
+    "name": "Oscar Bobb",
+    "team": "Fulham",
+    "url": "https://img.sofascore.com/api/v1/player/1065216/image",
+    "saved": "oscar-bobb.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1015256,
+    "name": "Rodrigo Muniz",
+    "team": "Fulham",
+    "url": "https://img.sofascore.com/api/v1/player/1015256/image",
+    "saved": "rodrigo-muniz.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 836698,
+    "name": "Ryan Sessegnon",
+    "team": "Fulham",
+    "url": "https://img.sofascore.com/api/v1/player/836698/image",
+    "saved": "ryan-sessegnon.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1514221,
+    "name": "Samuel Amissah",
+    "team": "Fulham",
+    "url": "https://img.sofascore.com/api/v1/player/1514221/image",
+    "saved": "samuel-amissah.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 793167,
+    "name": "Sander Berge",
+    "team": "Fulham",
+    "url": "https://img.sofascore.com/api/v1/player/793167/image",
+    "saved": "sander-berge.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 371222,
+    "name": "Saša Lukić",
+    "team": "Fulham",
+    "url": "https://img.sofascore.com/api/v1/player/371222/image",
+    "saved": "saa-luki.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 329417,
+    "name": "Timothy Castagne",
+    "team": "Fulham",
+    "url": "https://img.sofascore.com/api/v1/player/329417/image",
+    "saved": "timothy-castagne.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 82566,
+    "name": "Tom Cairney",
+    "team": "Fulham",
+    "url": "https://img.sofascore.com/api/v1/player/82566/image",
+    "saved": "tom-cairney.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 826155,
+    "name": "Abdülkadir Ömür",
+    "team": "Hull City",
+    "url": "https://img.sofascore.com/api/v1/player/826155/image",
+    "saved": "abdlkadir-mr.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1087476,
+    "name": "Abu Kamara",
+    "team": "Hull City",
+    "url": "https://img.sofascore.com/api/v1/player/1087476/image",
+    "saved": "abu-kamara.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 2488109,
+    "name": "Archie Howard",
+    "team": "Hull City",
+    "url": "https://img.sofascore.com/api/v1/player/2488109/image",
+    "saved": "archie-howard.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 2208513,
+    "name": "Calvin Okike",
+    "team": "Hull City",
+    "url": "https://img.sofascore.com/api/v1/player/2208513/image",
+    "saved": "calvin-okike.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1845232,
+    "name": "Cathal McCarthy",
+    "team": "Hull City",
+    "url": "https://img.sofascore.com/api/v1/player/1845232/image",
+    "saved": "cathal-mccarthy.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1138398,
+    "name": "Charlie Hughes",
+    "team": "Hull City",
+    "url": "https://img.sofascore.com/api/v1/player/1138398/image",
+    "saved": "charlie-hughes.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 991577,
+    "name": "Cody Drameh",
+    "team": "Hull City",
+    "url": "https://img.sofascore.com/api/v1/player/991577/image",
+    "saved": "cody-drameh.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1067117,
+    "name": "Darko Gyabi",
+    "team": "Hull City",
+    "url": "https://img.sofascore.com/api/v1/player/1067117/image",
+    "saved": "darko-gyabi.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 798676,
+    "name": "David Akintola",
+    "team": "Hull City",
+    "url": "https://img.sofascore.com/api/v1/player/798676/image",
+    "saved": "david-akintola.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 377166,
+    "name": "Dillon Phillips",
+    "team": "Hull City",
+    "url": "https://img.sofascore.com/api/v1/player/377166/image",
+    "saved": "dillon-phillips.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1046150,
+    "name": "Eliot Matazo",
+    "team": "Hull City",
+    "url": "https://img.sofascore.com/api/v1/player/1046150/image",
+    "saved": "eliot-matazo.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1012480,
+    "name": "Enis Destan",
+    "team": "Hull City",
+    "url": "https://img.sofascore.com/api/v1/player/1012480/image",
+    "saved": "enis-destan.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 926560,
+    "name": "Hidemasa Morita",
+    "team": "Hull City",
+    "url": "https://img.sofascore.com/api/v1/player/926560/image",
+    "saved": "hidemasa-morita.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1816055,
+    "name": "Hugh Parker",
+    "team": "Hull City",
+    "url": "https://img.sofascore.com/api/v1/player/1816055/image",
+    "saved": "hugh-parker.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 98448,
+    "name": "Jack Butland",
+    "team": "Hull City",
+    "url": "https://img.sofascore.com/api/v1/player/98448/image",
+    "saved": "jack-butland.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 100578,
+    "name": "John Egan",
+    "team": "Hull City",
+    "url": "https://img.sofascore.com/api/v1/player/100578/image",
+    "saved": "john-egan.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 784503,
+    "name": "Kieran Dowell",
+    "team": "Hull City",
+    "url": "https://img.sofascore.com/api/v1/player/784503/image",
+    "saved": "kieran-dowell.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 827587,
+    "name": "Lewie Coyle",
+    "team": "Hull City",
+    "url": "https://img.sofascore.com/api/v1/player/827587/image",
+    "saved": "lewie-coyle.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 902083,
+    "name": "Liam Millar",
+    "team": "Hull City",
+    "url": "https://img.sofascore.com/api/v1/player/902083/image",
+    "saved": "liam-millar.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1138421,
+    "name": "Mason Burstow",
+    "team": "Hull City",
+    "url": "https://img.sofascore.com/api/v1/player/1138421/image",
+    "saved": "mason-burstow.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 140479,
+    "name": "Matt Crooks",
+    "team": "Hull City",
+    "url": "https://img.sofascore.com/api/v1/player/140479/image",
+    "saved": "matt-crooks.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 368134,
+    "name": "Matt Targett",
+    "team": "Hull City",
+    "url": "https://img.sofascore.com/api/v1/player/368134/image",
+    "saved": "matt-targett.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 990833,
+    "name": "Matty Jacob",
+    "team": "Hull City",
+    "url": "https://img.sofascore.com/api/v1/player/990833/image",
+    "saved": "matty-jacob.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1125839,
+    "name": "Mohamed Belloumi",
+    "team": "Hull City",
+    "url": "https://img.sofascore.com/api/v1/player/1125839/image",
+    "saved": "mohamed-belloumi.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1537211,
+    "name": "Nathan Tinsdale",
+    "team": "Hull City",
+    "url": "https://img.sofascore.com/api/v1/player/1537211/image",
+    "saved": "nathan-tinsdale.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 1799127,
+    "name": "Noah Wadsworth",
+    "team": "Hull City",
+    "url": "https://img.sofascore.com/api/v1/player/1799127/image",
+    "saved": "noah-wadsworth.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 367228,
+    "name": "Oli McBurnie",
+    "team": "Hull City",
+    "url": "https://img.sofascore.com/api/v1/player/367228/image",
+    "saved": "oli-mcburnie.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 592876,
+    "name": "Paddy McNair",
+    "team": "Hull City",
+    "url": "https://img.sofascore.com/api/v1/player/592876/image",
+    "saved": "paddy-mcnair.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1488357,
+    "name": "Pharrell Brown",
+    "team": "Hull City",
+    "url": "https://img.sofascore.com/api/v1/player/1488357/image",
+    "saved": "pharrell-brown.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 864474,
+    "name": "Regan Slater",
+    "team": "Hull City",
+    "url": "https://img.sofascore.com/api/v1/player/864474/image",
+    "saved": "regan-slater.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1537214,
+    "name": "Rocco Coyle",
+    "team": "Hull City",
+    "url": "https://img.sofascore.com/api/v1/player/1537214/image",
+    "saved": "rocco-coyle.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 931304,
+    "name": "Ryan Giles",
+    "team": "Hull City",
+    "url": "https://img.sofascore.com/api/v1/player/931304/image",
+    "saved": "ryan-giles.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 307274,
+    "name": "Semi Ajayi",
+    "team": "Hull City",
+    "url": "https://img.sofascore.com/api/v1/player/307274/image",
+    "saved": "semi-ajayi.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1424762,
+    "name": "Stanley Ashbee",
+    "team": "Hull City",
+    "url": "https://img.sofascore.com/api/v1/player/1424762/image",
+    "saved": "stanley-ashbee.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 1008256,
+    "name": "Thimothee Lo-Tutala",
+    "team": "Hull City",
+    "url": "https://img.sofascore.com/api/v1/player/1008256/image",
+    "saved": "thimothee-lo-tutala.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1145130,
+    "name": "Óscar Zambrano",
+    "team": "Hull City",
+    "url": "https://img.sofascore.com/api/v1/player/1145130/image",
+    "saved": "scar-zambrano.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 1103589,
+    "name": "Abdul Fatawu Issahaku",
+    "team": "Ipswich Town",
+    "url": "https://img.sofascore.com/api/v1/player/1103589/image",
+    "saved": "abdul-fatawu-issahaku.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 796143,
+    "name": "Alex Palmer",
+    "team": "Ipswich Town",
+    "url": "https://img.sofascore.com/api/v1/player/796143/image",
+    "saved": "alex-palmer.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1010010,
+    "name": "Ali Al-Hamadi",
+    "team": "Ipswich Town",
+    "url": "https://img.sofascore.com/api/v1/player/1010010/image",
+    "saved": "ali-al-hamadi.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1007072,
+    "name": "Anis Mehmeti",
+    "team": "Ipswich Town",
+    "url": "https://img.sofascore.com/api/v1/player/1007072/image",
+    "saved": "anis-mehmeti.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 856495,
+    "name": "Azor Matusiwa",
+    "team": "Ipswich Town",
+    "url": "https://img.sofascore.com/api/v1/player/856495/image",
+    "saved": "azor-matusiwa.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 914412,
+    "name": "Ben Johnson",
+    "team": "Ipswich Town",
+    "url": "https://img.sofascore.com/api/v1/player/914412/image",
+    "saved": "ben-johnson.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1130909,
+    "name": "Cameron Humphreys",
+    "team": "Ipswich Town",
+    "url": "https://img.sofascore.com/api/v1/player/1130909/image",
+    "saved": "cameron-humphreys.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 849309,
+    "name": "Chiedozie Ogbene",
+    "team": "Ipswich Town",
+    "url": "https://img.sofascore.com/api/v1/player/849309/image",
+    "saved": "chiedozie-ogbene.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 198038,
+    "name": "Christian Walton",
+    "team": "Ipswich Town",
+    "url": "https://img.sofascore.com/api/v1/player/198038/image",
+    "saved": "christian-walton.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 190867,
+    "name": "Chuba Akpom",
+    "team": "Ipswich Town",
+    "url": "https://img.sofascore.com/api/v1/player/190867/image",
+    "saved": "chuba-akpom.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 886802,
+    "name": "Cédric Kipré",
+    "team": "Ipswich Town",
+    "url": "https://img.sofascore.com/api/v1/player/886802/image",
+    "saved": "cdric-kipr.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 832420,
+    "name": "Daizen Maeda",
+    "team": "Ipswich Town",
+    "url": "https://img.sofascore.com/api/v1/player/832420/image",
+    "saved": "daizen-maeda.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 856719,
+    "name": "Dara O'Shea",
+    "team": "Ipswich Town",
+    "url": "https://img.sofascore.com/api/v1/player/856719/image",
+    "saved": "dara-oshea.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 786022,
+    "name": "Darnell Furlong",
+    "team": "Ipswich Town",
+    "url": "https://img.sofascore.com/api/v1/player/786022/image",
+    "saved": "darnell-furlong.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 32673,
+    "name": "David Button",
+    "team": "Ipswich Town",
+    "url": "https://img.sofascore.com/api/v1/player/32673/image",
+    "saved": "david-button.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1128844,
+    "name": "Emersonn",
+    "team": "Ipswich Town",
+    "url": "https://img.sofascore.com/api/v1/player/1128844/image",
+    "saved": "emersonn.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1512180,
+    "name": "Finley Barbrook",
+    "team": "Ipswich Town",
+    "url": "https://img.sofascore.com/api/v1/player/1512180/image",
+    "saved": "finley-barbrook.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 839712,
+    "name": "George Hirst",
+    "team": "Ipswich Town",
+    "url": "https://img.sofascore.com/api/v1/player/839712/image",
+    "saved": "george-hirst.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 993439,
+    "name": "Harry Clarke",
+    "team": "Ipswich Town",
+    "url": "https://img.sofascore.com/api/v1/player/993439/image",
+    "saved": "harry-clarke.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 825719,
+    "name": "Issa Diop",
+    "team": "Ipswich Town",
+    "url": "https://img.sofascore.com/api/v1/player/825719/image",
+    "saved": "issa-diop.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 921005,
+    "name": "Jack Clarke",
+    "team": "Ipswich Town",
+    "url": "https://img.sofascore.com/api/v1/player/921005/image",
+    "saved": "jack-clarke.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 856669,
+    "name": "Jack Taylor",
+    "team": "Ipswich Town",
+    "url": "https://img.sofascore.com/api/v1/player/856669/image",
+    "saved": "jack-taylor.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 990821,
+    "name": "Jacob Greaves",
+    "team": "Ipswich Town",
+    "url": "https://img.sofascore.com/api/v1/player/990821/image",
+    "saved": "jacob-greaves.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1014461,
+    "name": "Jaden Philogene-Bidace",
+    "team": "Ipswich Town",
+    "url": "https://img.sofascore.com/api/v1/player/1014461/image",
+    "saved": "jaden-philogene-bidace.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1065134,
+    "name": "Kasey McAteer",
+    "team": "Ipswich Town",
+    "url": "https://img.sofascore.com/api/v1/player/1065134/image",
+    "saved": "kasey-mcateer.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1393970,
+    "name": "Kayne van Oevelen",
+    "team": "Ipswich Town",
+    "url": "https://img.sofascore.com/api/v1/player/1393970/image",
+    "saved": "kayne-van-oevelen.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 852394,
+    "name": "Kjell Scherpen",
+    "team": "Ipswich Town",
+    "url": "https://img.sofascore.com/api/v1/player/852394/image",
+    "saved": "kjell-scherpen.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 963493,
+    "name": "Leif Davis",
+    "team": "Ipswich Town",
+    "url": "https://img.sofascore.com/api/v1/player/963493/image",
+    "saved": "leif-davis.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 1014801,
+    "name": "Marcelino Núñez",
+    "team": "Ipswich Town",
+    "url": "https://img.sofascore.com/api/v1/player/1014801/image",
+    "saved": "marcelino-nez.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 354782,
+    "name": "Sammie Szmodics",
+    "team": "Ipswich Town",
+    "url": "https://img.sofascore.com/api/v1/player/354782/image",
+    "saved": "sammie-szmodics.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1154598,
+    "name": "Sindre Walle Egeli",
+    "team": "Ipswich Town",
+    "url": "https://img.sofascore.com/api/v1/player/1154598/image",
+    "saved": "sindre-walle-egeli.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 305302,
+    "name": "Wes Burns",
+    "team": "Ipswich Town",
+    "url": "https://img.sofascore.com/api/v1/player/305302/image",
+    "saved": "wes-burns.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 162417,
+    "name": "Alex Cairns",
+    "team": "Leeds United",
+    "url": "https://img.sofascore.com/api/v1/player/162417/image",
+    "saved": "alex-cairns.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1809530,
+    "name": "Alfie Cresswell",
+    "team": "Leeds United",
+    "url": "https://img.sofascore.com/api/v1/player/1809530/image",
+    "saved": "alfie-cresswell.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 889861,
+    "name": "Anton Stach",
+    "team": "Leeds United",
+    "url": "https://img.sofascore.com/api/v1/player/889861/image",
+    "saved": "anton-stach.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 871886,
+    "name": "Ao Tanaka",
+    "team": "Leeds United",
+    "url": "https://img.sofascore.com/api/v1/player/871886/image",
+    "saved": "ao-tanaka.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 973431,
+    "name": "Brenden Aaronson",
+    "team": "Leeds United",
+    "url": "https://img.sofascore.com/api/v1/player/973431/image",
+    "saved": "brenden-aaronson.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1158066,
+    "name": "Charlie Crew",
+    "team": "Leeds United",
+    "url": "https://img.sofascore.com/api/v1/player/1158066/image",
+    "saved": "charlie-crew.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 828639,
+    "name": "Daniel James",
+    "team": "Leeds United",
+    "url": "https://img.sofascore.com/api/v1/player/828639/image",
+    "saved": "daniel-james.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 372344,
+    "name": "Dominic Calvert-Lewin",
+    "team": "Leeds United",
+    "url": "https://img.sofascore.com/api/v1/player/372344/image",
+    "saved": "dominic-calvert-lewin.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 847097,
+    "name": "Ethan Ampadu",
+    "team": "Leeds United",
+    "url": "https://img.sofascore.com/api/v1/player/847097/image",
+    "saved": "ethan-ampadu.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 834308,
+    "name": "Gabriel Gudmundsson",
+    "team": "Leeds United",
+    "url": "https://img.sofascore.com/api/v1/player/834308/image",
+    "saved": "gabriel-gudmundsson.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 355528,
+    "name": "Harry Wilson",
+    "team": "Leeds United",
+    "url": "https://img.sofascore.com/api/v1/player/355528/image",
+    "saved": "harry-wilson.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 911679,
+    "name": "Ilia Gruev",
+    "team": "Leeds United",
+    "url": "https://img.sofascore.com/api/v1/player/911679/image",
+    "saved": "ilia-gruev.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 886930,
+    "name": "Jaka Bijol",
+    "team": "Leeds United",
+    "url": "https://img.sofascore.com/api/v1/player/886930/image",
+    "saved": "jaka-bijol.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 827681,
+    "name": "James Justin",
+    "team": "Leeds United",
+    "url": "https://img.sofascore.com/api/v1/player/827681/image",
+    "saved": "james-justin.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 929132,
+    "name": "Jayden Bogle",
+    "team": "Leeds United",
+    "url": "https://img.sofascore.com/api/v1/player/929132/image",
+    "saved": "jayden-bogle.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1899485,
+    "name": "Jayden Lienou",
+    "team": "Leeds United",
+    "url": "https://img.sofascore.com/api/v1/player/1899485/image",
+    "saved": "jayden-lienou.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 945806,
+    "name": "Joe Gelhardt",
+    "team": "Leeds United",
+    "url": "https://img.sofascore.com/api/v1/player/945806/image",
+    "saved": "joe-gelhardt.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 828640,
+    "name": "Joe Rodon",
+    "team": "Leeds United",
+    "url": "https://img.sofascore.com/api/v1/player/828640/image",
+    "saved": "joe-rodon.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 850823,
+    "name": "Joël Piroe",
+    "team": "Leeds United",
+    "url": "https://img.sofascore.com/api/v1/player/850823/image",
+    "saved": "jol-piroe.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 909966,
+    "name": "Largie Ramazani",
+    "team": "Leeds United",
+    "url": "https://img.sofascore.com/api/v1/player/909966/image",
+    "saved": "largie-ramazani.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 871290,
+    "name": "Lucas Perri",
+    "team": "Leeds United",
+    "url": "https://img.sofascore.com/api/v1/player/871290/image",
+    "saved": "lucas-perri.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 803185,
+    "name": "Lukas Nmecha",
+    "team": "Leeds United",
+    "url": "https://img.sofascore.com/api/v1/player/803185/image",
+    "saved": "lukas-nmecha.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1170693,
+    "name": "Mateo Joseph",
+    "team": "Leeds United",
+    "url": "https://img.sofascore.com/api/v1/player/1170693/image",
+    "saved": "mateo-joseph.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 865523,
+    "name": "Noah Okafor",
+    "team": "Leeds United",
+    "url": "https://img.sofascore.com/api/v1/player/865523/image",
+    "saved": "noah-okafor.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1808314,
+    "name": "Rhys Chadwick-Chaplin",
+    "team": "Leeds United",
+    "url": "https://img.sofascore.com/api/v1/player/1808314/image",
+    "saved": "rhys-chadwick-chaplin.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 254713,
+    "name": "Sam Byram",
+    "team": "Leeds United",
+    "url": "https://img.sofascore.com/api/v1/player/254713/image",
+    "saved": "sam-byram.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1584929,
+    "name": "Sam Chambers",
+    "team": "Leeds United",
+    "url": "https://img.sofascore.com/api/v1/player/1584929/image",
+    "saved": "sam-chambers.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 866191,
+    "name": "Sean Longstaff",
+    "team": "Leeds United",
+    "url": "https://img.sofascore.com/api/v1/player/866191/image",
+    "saved": "sean-longstaff.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 826167,
+    "name": "Sebastiaan Bornauw",
+    "team": "Leeds United",
+    "url": "https://img.sofascore.com/api/v1/player/826167/image",
+    "saved": "sebastiaan-bornauw.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1118177,
+    "name": "Tarik Muharemović",
+    "team": "Leeds United",
+    "url": "https://img.sofascore.com/api/v1/player/1118177/image",
+    "saved": "tarik-muharemovi.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 998951,
+    "name": "Wilfried Gnonto",
+    "team": "Leeds United",
+    "url": "https://img.sofascore.com/api/v1/player/998951/image",
+    "saved": "wilfried-gnonto.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 823941,
+    "name": "Alexander Isak",
+    "team": "Liverpool FC",
+    "url": "https://img.sofascore.com/api/v1/player/823941/image",
+    "saved": "alexander-isak.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 895324,
+    "name": "Alexis Mac Allister",
+    "team": "Liverpool FC",
+    "url": "https://img.sofascore.com/api/v1/player/895324/image",
+    "saved": "alexis-mac-allister.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 243609,
+    "name": "Alisson",
+    "team": "Liverpool FC",
+    "url": "https://img.sofascore.com/api/v1/player/243609/image",
+    "saved": "alisson.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1188167,
+    "name": "Calum Scanlon",
+    "team": "Liverpool FC",
+    "url": "https://img.sofascore.com/api/v1/player/1188167/image",
+    "saved": "calum-scanlon.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 991227,
+    "name": "Calvin Ramsay",
+    "team": "Liverpool FC",
+    "url": "https://img.sofascore.com/api/v1/player/991227/image",
+    "saved": "calvin-ramsay.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 862967,
+    "name": "Cody Gakpo",
+    "team": "Liverpool FC",
+    "url": "https://img.sofascore.com/api/v1/player/862967/image",
+    "saved": "cody-gakpo.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1008402,
+    "name": "Conor Bradley",
+    "team": "Liverpool FC",
+    "url": "https://img.sofascore.com/api/v1/player/1008402/image",
+    "saved": "conor-bradley.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 927353,
+    "name": "Curtis Jones",
+    "team": "Liverpool FC",
+    "url": "https://img.sofascore.com/api/v1/player/927353/image",
+    "saved": "curtis-jones.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 869856,
+    "name": "Dominik Szoboszlai",
+    "team": "Liverpool FC",
+    "url": "https://img.sofascore.com/api/v1/player/869856/image",
+    "saved": "dominik-szoboszlai.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 845386,
+    "name": "Federico Chiesa",
+    "team": "Liverpool FC",
+    "url": "https://img.sofascore.com/api/v1/player/845386/image",
+    "saved": "federico-chiesa.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1019322,
+    "name": "Florian Wirtz",
+    "team": "Liverpool FC",
+    "url": "https://img.sofascore.com/api/v1/player/1019322/image",
+    "saved": "florian-wirtz.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 284417,
+    "name": "Freddie Woodman",
+    "team": "Liverpool FC",
+    "url": "https://img.sofascore.com/api/v1/player/284417/image",
+    "saved": "freddie-woodman.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 930997,
+    "name": "Giorgi Mamardashvili",
+    "team": "Liverpool FC",
+    "url": "https://img.sofascore.com/api/v1/player/930997/image",
+    "saved": "giorgi-mamardashvili.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1473137,
+    "name": "Giovanni Leoni",
+    "team": "Liverpool FC",
+    "url": "https://img.sofascore.com/api/v1/player/1473137/image",
+    "saved": "giovanni-leoni.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1008403,
+    "name": "Harvey Davies",
+    "team": "Liverpool FC",
+    "url": "https://img.sofascore.com/api/v1/player/1008403/image",
+    "saved": "harvey-davies.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 955245,
+    "name": "Harvey Elliott",
+    "team": "Liverpool FC",
+    "url": "https://img.sofascore.com/api/v1/player/955245/image",
+    "saved": "harvey-elliott.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1048422,
+    "name": "Hugo Ekitiké",
+    "team": "Liverpool FC",
+    "url": "https://img.sofascore.com/api/v1/player/1048422/image",
+    "saved": "hugo-ekitik.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1929673,
+    "name": "Ifeanyi Ndukwe",
+    "team": "Liverpool FC",
+    "url": "https://img.sofascore.com/api/v1/player/1929673/image",
+    "saved": "ifeanyi-ndukwe.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1148511,
+    "name": "Isaac Mabaya",
+    "team": "Liverpool FC",
+    "url": "https://img.sofascore.com/api/v1/player/1148511/image",
+    "saved": "isaac-mabaya.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 1138428,
+    "name": "James McConnell",
+    "team": "Liverpool FC",
+    "url": "https://img.sofascore.com/api/v1/player/1138428/image",
+    "saved": "james-mcconnell.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 970361,
+    "name": "Jeremie Frimpong",
+    "team": "Liverpool FC",
+    "url": "https://img.sofascore.com/api/v1/player/970361/image",
+    "saved": "jeremie-frimpong.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 318927,
+    "name": "Joe Gomez",
+    "team": "Liverpool FC",
+    "url": "https://img.sofascore.com/api/v1/player/318927/image",
+    "saved": "joe-gomez.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 2014127,
+    "name": "Josh Sonni-Lambie",
+    "team": "Liverpool FC",
+    "url": "https://img.sofascore.com/api/v1/player/2014127/image",
+    "saved": "josh-sonni-lambie.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 2677575,
+    "name": "Joshua Oluwatobi Abe",
+    "team": "Liverpool FC",
+    "url": "https://img.sofascore.com/api/v1/player/2148398/image",
+    "saved": "joshua-oluwatobi-abe.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1445625,
+    "name": "Jérémy Jacquet",
+    "team": "Liverpool FC",
+    "url": "https://img.sofascore.com/api/v1/player/1445625/image",
+    "saved": "jrmy-jacquet.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1462781,
+    "name": "Kieran Morrison",
+    "team": "Liverpool FC",
+    "url": "https://img.sofascore.com/api/v1/player/1462781/image",
+    "saved": "kieran-morrison.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1899685,
+    "name": "Kornel Misciur",
+    "team": "Liverpool FC",
+    "url": "https://img.sofascore.com/api/v1/player/1899685/image",
+    "saved": "kornel-misciur.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 786259,
+    "name": "Kostas Tsimikas",
+    "team": "Liverpool FC",
+    "url": "https://img.sofascore.com/api/v1/player/786259/image",
+    "saved": "kostas-tsimikas.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1403111,
+    "name": "Lewis Koumas",
+    "team": "Liverpool FC",
+    "url": "https://img.sofascore.com/api/v1/player/1403111/image",
+    "saved": "lewis-koumas.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1134530,
+    "name": "Luke Chambers",
+    "team": "Liverpool FC",
+    "url": "https://img.sofascore.com/api/v1/player/1134530/image",
+    "saved": "luke-chambers.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 1097425,
+    "name": "Miloš Kerkez",
+    "team": "Liverpool FC",
+    "url": "https://img.sofascore.com/api/v1/player/1097425/image",
+    "saved": "milo-kerkez.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 2169894,
+    "name": "Mor Talla Ndiaye",
+    "team": "Liverpool FC",
+    "url": "https://img.sofascore.com/api/v1/player/2169894/image",
+    "saved": "mor-talla-ndiaye.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 979114,
+    "name": "Owen Beck",
+    "team": "Liverpool FC",
+    "url": "https://img.sofascore.com/api/v1/player/979114/image",
+    "saved": "owen-beck.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 1881902,
+    "name": "Rio Ngumoha",
+    "team": "Liverpool FC",
+    "url": "https://img.sofascore.com/api/v1/player/1881902/image",
+    "saved": "rio-ngumoha.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 904897,
+    "name": "Ryan Gravenberch",
+    "team": "Liverpool FC",
+    "url": "https://img.sofascore.com/api/v1/player/904897/image",
+    "saved": "ryan-gravenberch.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1142636,
+    "name": "Stefan Bajčetić",
+    "team": "Liverpool FC",
+    "url": "https://img.sofascore.com/api/v1/player/1142636/image",
+    "saved": "stefan-bajeti.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 1445945,
+    "name": "Trey Nyoni",
+    "team": "Liverpool FC",
+    "url": "https://img.sofascore.com/api/v1/player/1445945/image",
+    "saved": "trey-nyoni.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 151545,
+    "name": "Virgil van Dijk",
+    "team": "Liverpool FC",
+    "url": "https://img.sofascore.com/api/v1/player/151545/image",
+    "saved": "virgil-van-dijk.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1145642,
+    "name": "Víctor Muñoz",
+    "team": "Liverpool FC",
+    "url": "https://img.sofascore.com/api/v1/player/1145642/image",
+    "saved": "vctor-muoz.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 927359,
+    "name": "Vítězslav Jaroš",
+    "team": "Liverpool FC",
+    "url": "https://img.sofascore.com/api/v1/player/927359/image",
+    "saved": "vtzslav-jaro.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 143040,
+    "name": "Wataru Endo",
+    "team": "Liverpool FC",
+    "url": "https://img.sofascore.com/api/v1/player/143040/image",
+    "saved": "wataru-endo.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1984100,
+    "name": "Will Wright",
+    "team": "Liverpool FC",
+    "url": "https://img.sofascore.com/api/v1/player/1984100/image",
+    "saved": "will-wright.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1194333,
+    "name": "Abdukodir Khusanov",
+    "team": "Manchester City",
+    "url": "https://img.sofascore.com/api/v1/player/1194333/image",
+    "saved": "abdukodir-khusanov.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1606792,
+    "name": "Abdulay Juma Bah",
+    "team": "Manchester City",
+    "url": "https://img.sofascore.com/api/v1/player/1606792/image",
+    "saved": "abdulay-juma-bah.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 934354,
+    "name": "Antoine Semenyo",
+    "team": "Manchester City",
+    "url": "https://img.sofascore.com/api/v1/player/934354/image",
+    "saved": "antoine-semenyo.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1402918,
+    "name": "Charlie Gray",
+    "team": "Manchester City",
+    "url": "https://img.sofascore.com/api/v1/player/1402918/image",
+    "saved": "charlie-gray.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 1482424,
+    "name": "Claudio Echeverri",
+    "team": "Manchester City",
+    "url": "https://img.sofascore.com/api/v1/player/1482424/image",
+    "saved": "claudio-echeverri.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1167025,
+    "name": "Divin Mubama",
+    "team": "Manchester City",
+    "url": "https://img.sofascore.com/api/v1/player/1167025/image",
+    "saved": "divin-mubama.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 1467990,
+    "name": "Divine Mukasa",
+    "team": "Manchester City",
+    "url": "https://img.sofascore.com/api/v1/player/1467990/image",
+    "saved": "divine-mukasa.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 994546,
+    "name": "Elliot Anderson",
+    "team": "Manchester City",
+    "url": "https://img.sofascore.com/api/v1/player/994546/image",
+    "saved": "elliot-anderson.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 839956,
+    "name": "Erling Haaland",
+    "team": "Manchester City",
+    "url": "https://img.sofascore.com/api/v1/player/839956/image",
+    "saved": "erling-haaland.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 824509,
+    "name": "Gianluigi Donnarumma",
+    "team": "Manchester City",
+    "url": "https://img.sofascore.com/api/v1/player/824509/image",
+    "saved": "gianluigi-donnarumma.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1006189,
+    "name": "Issa Kaboré",
+    "team": "Manchester City",
+    "url": "https://img.sofascore.com/api/v1/player/1006189/image",
+    "saved": "issa-kabor.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 189061,
+    "name": "Jack Grealish",
+    "team": "Manchester City",
+    "url": "https://img.sofascore.com/api/v1/player/189061/image",
+    "saved": "jack-grealish.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1402923,
+    "name": "Jaden Heskey",
+    "team": "Manchester City",
+    "url": "https://img.sofascore.com/api/v1/player/1402923/image",
+    "saved": "jaden-heskey.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 980643,
+    "name": "James Trafford",
+    "team": "Manchester City",
+    "url": "https://img.sofascore.com/api/v1/player/980643/image",
+    "saved": "james-trafford.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1861707,
+    "name": "Jeremy Monga",
+    "team": "Manchester City",
+    "url": "https://img.sofascore.com/api/v1/player/1861707/image",
+    "saved": "jeremy-monga.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1017915,
+    "name": "Josh Wilson-Esbrand",
+    "team": "Manchester City",
+    "url": "https://img.sofascore.com/api/v1/player/1017915/image",
+    "saved": "josh-wilson-esbrand.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 964994,
+    "name": "Joško Gvardiol",
+    "team": "Manchester City",
+    "url": "https://img.sofascore.com/api/v1/player/964994/image",
+    "saved": "joko-gvardiol.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 934386,
+    "name": "Jérémy Doku",
+    "team": "Manchester City",
+    "url": "https://img.sofascore.com/api/v1/player/934386/image",
+    "saved": "jrmy-doku.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1899484,
+    "name": "Kaden Braithwaite",
+    "team": "Manchester City",
+    "url": "https://img.sofascore.com/api/v1/player/1899484/image",
+    "saved": "kaden-braithwaite.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 786028,
+    "name": "Kalvin Phillips",
+    "team": "Manchester City",
+    "url": "https://img.sofascore.com/api/v1/player/786028/image",
+    "saved": "kalvin-phillips.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1402735,
+    "name": "Kian Noble",
+    "team": "Manchester City",
+    "url": "https://img.sofascore.com/api/v1/player/1402735/image",
+    "saved": "kian-noble.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 877994,
+    "name": "Marc Guéhi",
+    "team": "Manchester City",
+    "url": "https://img.sofascore.com/api/v1/player/877994/image",
+    "saved": "marc-guhi.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 257993,
+    "name": "Marcus Bettinelli",
+    "team": "Manchester City",
+    "url": "https://img.sofascore.com/api/v1/player/257993/image",
+    "saved": "marcus-bettinelli.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 136710,
+    "name": "Mateo Kovačić",
+    "team": "Manchester City",
+    "url": "https://img.sofascore.com/api/v1/player/136710/image",
+    "saved": "mateo-kovai.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 945122,
+    "name": "Matheus Nunes",
+    "team": "Manchester City",
+    "url": "https://img.sofascore.com/api/v1/player/945122/image",
+    "saved": "matheus-nunes.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1168513,
+    "name": "Max Alleyne",
+    "team": "Manchester City",
+    "url": "https://img.sofascore.com/api/v1/player/1168513/image",
+    "saved": "max-alleyne.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 954056,
+    "name": "Nico González",
+    "team": "Manchester City",
+    "url": "https://img.sofascore.com/api/v1/player/954056/image",
+    "saved": "nico-gonzlez.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1142703,
+    "name": "Nico O'Reilly",
+    "team": "Manchester City",
+    "url": "https://img.sofascore.com/api/v1/player/1142703/image",
+    "saved": "nico-oreilly.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 873554,
+    "name": "Omar Marmoush",
+    "team": "Manchester City",
+    "url": "https://img.sofascore.com/api/v1/player/873554/image",
+    "saved": "omar-marmoush.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 859765,
+    "name": "Phil Foden",
+    "team": "Manchester City",
+    "url": "https://img.sofascore.com/api/v1/player/859765/image",
+    "saved": "phil-foden.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 931278,
+    "name": "Rayan Aït-Nouri",
+    "team": "Manchester City",
+    "url": "https://img.sofascore.com/api/v1/player/931278/image",
+    "saved": "rayan-at-nouri.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 979128,
+    "name": "Rayan Cherki",
+    "team": "Manchester City",
+    "url": "https://img.sofascore.com/api/v1/player/979128/image",
+    "saved": "rayan-cherki.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1136731,
+    "name": "Rico Lewis",
+    "team": "Manchester City",
+    "url": "https://img.sofascore.com/api/v1/player/1136731/image",
+    "saved": "rico-lewis.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 827606,
+    "name": "Rodri",
+    "team": "Manchester City",
+    "url": "https://img.sofascore.com/api/v1/player/827606/image",
+    "saved": "rodri.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1826151,
+    "name": "Ryan McAidoo",
+    "team": "Manchester City",
+    "url": "https://img.sofascore.com/api/v1/player/1826151/image",
+    "saved": "ryan-mcaidoo.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 318941,
+    "name": "Rúben Dias",
+    "team": "Manchester City",
+    "url": "https://img.sofascore.com/api/v1/player/318941/image",
+    "saved": "rben-dias.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1046795,
+    "name": "Savinho",
+    "team": "Manchester City",
+    "url": "https://img.sofascore.com/api/v1/player/1046795/image",
+    "saved": "savinho.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1402791,
+    "name": "Stephen Mfuni",
+    "team": "Manchester City",
+    "url": "https://img.sofascore.com/api/v1/player/1402791/image",
+    "saved": "stephen-mfuni.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 893549,
+    "name": "Tijjani Reijnders",
+    "team": "Manchester City",
+    "url": "https://img.sofascore.com/api/v1/player/893549/image",
+    "saved": "tijjani-reijnders.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1899477,
+    "name": "Tyrone Samba",
+    "team": "Manchester City",
+    "url": "https://img.sofascore.com/api/v1/player/1899477/image",
+    "saved": "tyrone-samba.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1485300,
+    "name": "Vitor Reis",
+    "team": "Manchester City",
+    "url": "https://img.sofascore.com/api/v1/player/1485300/image",
+    "saved": "vitor-reis.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 815890,
+    "name": "Altay Bayındır",
+    "team": "Manchester United",
+    "url": "https://img.sofascore.com/api/v1/player/815890/image",
+    "saved": "altay-bayndr.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 971037,
+    "name": "Amad Diallo",
+    "team": "Manchester United",
+    "url": "https://img.sofascore.com/api/v1/player/971037/image",
+    "saved": "amad-diallo.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1105779,
+    "name": "Andrey Santos",
+    "team": "Manchester United",
+    "url": "https://img.sofascore.com/api/v1/player/1105779/image",
+    "saved": "andrey-santos.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1445799,
+    "name": "Ayden Heaven",
+    "team": "Manchester United",
+    "url": "https://img.sofascore.com/api/v1/player/1445799/image",
+    "saved": "ayden-heaven.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1545190,
+    "name": "Bendito Mantato",
+    "team": "Manchester United",
+    "url": "https://img.sofascore.com/api/v1/player/1545190/image",
+    "saved": "bendito-mantato.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 986397,
+    "name": "Benjamin Šeško",
+    "team": "Manchester United",
+    "url": "https://img.sofascore.com/api/v1/player/986397/image",
+    "saved": "benjamin-eko.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 288205,
+    "name": "Bruno Fernandes",
+    "team": "Manchester United",
+    "url": "https://img.sofascore.com/api/v1/player/288205/image",
+    "saved": "bruno-fernandes.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 927083,
+    "name": "Bryan Mbeumo",
+    "team": "Manchester United",
+    "url": "https://img.sofascore.com/api/v1/player/927083/image",
+    "saved": "bryan-mbeumo.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1566204,
+    "name": "Chido Obi-Martin",
+    "team": "Manchester United",
+    "url": "https://img.sofascore.com/api/v1/player/1566204/image",
+    "saved": "chido-obi-martin.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1545160,
+    "name": "Daniel Armer",
+    "team": "Manchester United",
+    "url": "https://img.sofascore.com/api/v1/player/1545160/image",
+    "saved": "daniel-armer.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 1146145,
+    "name": "Daniel Gore",
+    "team": "Manchester United",
+    "url": "https://img.sofascore.com/api/v1/player/1146145/image",
+    "saved": "daniel-gore.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 1005664,
+    "name": "Dermot Mee",
+    "team": "Manchester United",
+    "url": "https://img.sofascore.com/api/v1/player/1005664/image",
+    "saved": "dermot-mee.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 1900795,
+    "name": "Diego León",
+    "team": "Manchester United",
+    "url": "https://img.sofascore.com/api/v1/player/1900795/image",
+    "saved": "diego-len.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 843200,
+    "name": "Diogo Dalot",
+    "team": "Manchester United",
+    "url": "https://img.sofascore.com/api/v1/player/843200/image",
+    "saved": "diogo-dalot.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1394261,
+    "name": "Elyh Harrison",
+    "team": "Manchester United",
+    "url": "https://img.sofascore.com/api/v1/player/1394261/image",
+    "saved": "elyh-harrison.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 2020718,
+    "name": "Enzo Kana-Biyik",
+    "team": "Manchester United",
+    "url": "https://img.sofascore.com/api/v1/player/2020718/image",
+    "saved": "enzo-kana-biyik.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 1426625,
+    "name": "Ethan Wheatley",
+    "team": "Manchester United",
+    "url": "https://img.sofascore.com/api/v1/player/1426625/image",
+    "saved": "ethan-wheatley.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 1475508,
+    "name": "Ethan Williams",
+    "team": "Manchester United",
+    "url": "https://img.sofascore.com/api/v1/player/1475508/image",
+    "saved": "ethan-williams.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 1899546,
+    "name": "Godwill Kukonki",
+    "team": "Manchester United",
+    "url": "https://img.sofascore.com/api/v1/player/1899546/image",
+    "saved": "godwill-kukonki.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 1150926,
+    "name": "Habeeb Ogunneye",
+    "team": "Manchester United",
+    "url": "https://img.sofascore.com/api/v1/player/1150926/image",
+    "saved": "habeeb-ogunneye.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 1461595,
+    "name": "Harry Amass",
+    "team": "Manchester United",
+    "url": "https://img.sofascore.com/api/v1/player/1461595/image",
+    "saved": "harry-amass.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 149380,
+    "name": "Harry Maguire",
+    "team": "Manchester United",
+    "url": "https://img.sofascore.com/api/v1/player/149380/image",
+    "saved": "harry-maguire.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 2114909,
+    "name": "JJ Gabriel",
+    "team": "Manchester United",
+    "url": [
+      "https://img.sofascore.com/api/v1/player/2114909/image",
+      "https://img.sofascore.com/api/v1/team/35/image",
+      "https://img.sofascore.com/api/v1/country/EN/flag",
+      "https://img.sofascore.com/api/v1/team/1977/image",
+      "https://img.sofascore.com/api/v1/team/1980/image",
+      "https://img.sofascore.com/api/v1/team/1951/image",
+      "https://img.sofascore.com/api/v1/team/1940/image",
+      "https://img.sofascore.com/api/v1/team/3215/image",
+      "https://img.sofascore.com/api/v1/team/7628/image",
+      "https://img.sofascore.com/api/v1/team/1968/image",
+      "https://img.sofascore.com/api/v1/team/2012/image",
+      "https://img.sofascore.com/api/v1/team/1949/image",
+      "https://img.sofascore.com/api/v1/team/1932/image",
+      "https://img.sofascore.com/api/v1/team/36534/image",
+      "https://img.sofascore.com/api/v1/team/1936/image",
+      "https://img.sofascore.com/api/v1/team/1947/image",
+      "https://img.sofascore.com/api/v1/team/1943/image",
+      "https://img.sofascore.com/api/v1/team/2355/image",
+      "https://img.sofascore.com/api/v1/team/2353/image",
+      "https://img.sofascore.com/api/v1/team/1974/image",
+      "https://img.sofascore.com/api/v1/team/1961/image",
+      "https://img.sofascore.com/api/v1/team/3206/image",
+      "https://img.sofascore.com/api/v1/team/36839/image",
+      "https://img.sofascore.com/api/v1/team/1963/image",
+      "https://img.sofascore.com/api/v1/team/2020/image",
+      "https://img.sofascore.com/api/v1/team/3212/image",
+      "https://img.sofascore.com/api/v1/team/3202/image",
+      "https://img.sofascore.com/api/v1/team/21982/image",
+      "https://img.sofascore.com/api/v1/team/5926/image",
+      "https://img.sofascore.com/api/v1/team/21845/image",
+      "https://img.sofascore.com/api/v1/team/1954/image",
+      "https://img.sofascore.com/api/v1/team/3211/image",
+      "https://img.sofascore.com/api/v1/team/3217/image",
+      "https://img.sofascore.com/api/v1/team/1966/image",
+      "https://img.sofascore.com/api/v1/team/1957/image",
+      "https://img.sofascore.com/api/v1/team/1939/image",
+      "https://img.sofascore.com/api/v1/team/1948/image",
+      "https://img.sofascore.com/api/v1/team/3218/image",
+      "https://img.sofascore.com/api/v1/team/4937/image",
+      "https://img.sofascore.com/api/v1/team/1931/image",
+      "https://img.sofascore.com/api/v1/team/1944/image",
+      "https://www.sofascore.com/api/v1/player/2114909/events/last/0",
+      "https://www.sofascore.com/api/v1/player/2114909/national-team-statistics",
+      "https://www.sofascore.com/api/v1/player/2114909/characteristics",
+      "https://www.sofascore.com/api/v1/player/2114909/attribute-overviews",
+      "https://www.sofascore.com/api/v1/player/2114909/statistics/seasons",
+      "https://www.sofascore.com/api/v1/player/2114909/statistics",
+      "https://www.sofascore.com/api/v1/player/2114909/media/summary/country/KR",
+      "https://img.sofascore.com/api/v1/offers/banner/1040/background",
+      "https://img.sofascore.com/api/v1/offers/banner/1040/logo",
+      "https://img.sofascore.com/api/v1/unique-tournament/853/image",
+      "https://img.sofascore.com/api/v1/team/35/image/small",
+      "https://img.sofascore.com/api/v1/team/2836/image/small",
+      "https://www.sofascore.com/api/v1/player/2114909/unique-tournaments",
+      "https://www.sofascore.com/api/v1/player/2114909/media",
+      "https://www.sofascore.com/api/v1/player/2114909/media/videos",
+      "https://img.sofascore.com/api/v1/team/1161/image/small",
+      "https://img.sofascore.com/api/v1/unique-tournament/24640/image",
+      "https://img.sofascore.com/api/v1/unique-tournament/23122/image",
+      "https://img.sofascore.com/api/v1/unique-tournament/755/image",
+      "https://img.sofascore.com/api/v1/team/758669/image/small",
+      "https://img.sofascore.com/api/v1/team/759484/image/small",
+      "https://img.sofascore.com/api/v1/team/757445/image/small",
+      "https://img.sofascore.com/api/v1/team/260534/image/small",
+      "https://img.sofascore.com/api/v1/team/757295/image/small",
+      "https://img.sofascore.com/api/v1/team/764049/image/small",
+      "https://img.sofascore.com/api/v1/team/22599/image/small",
+      "https://img.sofascore.com/api/v1/team/22600/image/small",
+      "https://img.sofascore.com/api/v1/team/22615/image/small",
+      "https://img.sofascore.com/api/v1/team/22601/image/small",
+      "https://img.sofascore.com/api/v1/player/2114909/image",
+      "https://img.sofascore.com/api/v1/player/2114909/image/small",
+      "https://www.sofascore.com/api/v1/player/2114909/image"
+    ],
+    "saved": null,
+    "status": "failed: http-404"
+  },
+  {
+    "playerId": 1402726,
+    "name": "Jack Fletcher",
+    "team": "Manchester United",
+    "url": "https://img.sofascore.com/api/v1/player/1402726/image",
+    "saved": "jack-fletcher.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1545162,
+    "name": "Jacob Devaney",
+    "team": "Manchester United",
+    "url": "https://img.sofascore.com/api/v1/player/1545162/image",
+    "saved": "jacob-devaney.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 1545196,
+    "name": "Jaydan Kamason",
+    "team": "Manchester United",
+    "url": "https://img.sofascore.com/api/v1/player/1545196/image",
+    "saved": "jaydan-kamason.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 1881884,
+    "name": "Jim Thwaites",
+    "team": "Manchester United",
+    "url": "https://img.sofascore.com/api/v1/player/1881884/image",
+    "saved": "jim-thwaites.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 917007,
+    "name": "Joshua Zirkzee",
+    "team": "Manchester United",
+    "url": "https://img.sofascore.com/api/v1/player/917007/image",
+    "saved": "joshua-zirkzee.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 123689,
+    "name": "Karl Darlow",
+    "team": "Manchester United",
+    "url": "https://img.sofascore.com/api/v1/player/123689/image",
+    "saved": "karl-darlow.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1142175,
+    "name": "Kobbie Mainoo",
+    "team": "Manchester United",
+    "url": "https://img.sofascore.com/api/v1/player/1142175/image",
+    "saved": "kobbie-mainoo.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1153315,
+    "name": "Leny Yoro",
+    "team": "Manchester United",
+    "url": "https://img.sofascore.com/api/v1/player/1153315/image",
+    "saved": "leny-yoro.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 859999,
+    "name": "Lisandro Martínez",
+    "team": "Manchester United",
+    "url": "https://img.sofascore.com/api/v1/player/859999/image",
+    "saved": "lisandro-martnez.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 190839,
+    "name": "Luke Shaw",
+    "team": "Manchester United",
+    "url": "https://img.sofascore.com/api/v1/player/190839/image",
+    "saved": "luke-shaw.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 846425,
+    "name": "Manuel Ugarte",
+    "team": "Manchester United",
+    "url": "https://img.sofascore.com/api/v1/player/846425/image",
+    "saved": "manuel-ugarte.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 814590,
+    "name": "Marcus Rashford",
+    "team": "Manchester United",
+    "url": "https://img.sofascore.com/api/v1/player/814590/image",
+    "saved": "marcus-rashford.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 836694,
+    "name": "Mason Mount",
+    "team": "Manchester United",
+    "url": "https://img.sofascore.com/api/v1/player/836694/image",
+    "saved": "mason-mount.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 886363,
+    "name": "Matheus Cunha",
+    "team": "Manchester United",
+    "url": "https://img.sofascore.com/api/v1/player/886363/image",
+    "saved": "matheus-cunha.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 803031,
+    "name": "Matthijs de Ligt",
+    "team": "Manchester United",
+    "url": "https://img.sofascore.com/api/v1/player/803031/image",
+    "saved": "matthijs-de-ligt.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 847030,
+    "name": "Noussair Mazraoui",
+    "team": "Manchester United",
+    "url": "https://img.sofascore.com/api/v1/player/847030/image",
+    "saved": "noussair-mazraoui.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1397168,
+    "name": "Patrick Dorgu",
+    "team": "Manchester United",
+    "url": "https://img.sofascore.com/api/v1/player/1397168/image",
+    "saved": "patrick-dorgu.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1101989,
+    "name": "Radek Vitek",
+    "team": "Manchester United",
+    "url": "https://img.sofascore.com/api/v1/player/1101989/image",
+    "saved": "radek-vitek.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 1545200,
+    "name": "Reece Munro",
+    "team": "Manchester United",
+    "url": "https://img.sofascore.com/api/v1/player/1545200/image",
+    "saved": "reece-munro.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 964753,
+    "name": "Senne Lammens",
+    "team": "Manchester United",
+    "url": "https://img.sofascore.com/api/v1/player/964753/image",
+    "saved": "senne-lammens.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1465865,
+    "name": "Shea Lacey",
+    "team": "Manchester United",
+    "url": "https://img.sofascore.com/api/v1/player/1465865/image",
+    "saved": "shea-lacey.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1084356,
+    "name": "Toby Collyer",
+    "team": "Manchester United",
+    "url": "https://img.sofascore.com/api/v1/player/1084356/image",
+    "saved": "toby-collyer.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 18122,
+    "name": "Tom Heaton",
+    "team": "Manchester United",
+    "url": "https://img.sofascore.com/api/v1/player/18122/image",
+    "saved": "tom-heaton.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1402850,
+    "name": "Tyler Fletcher",
+    "team": "Manchester United",
+    "url": "https://img.sofascore.com/api/v1/player/1402850/image",
+    "saved": "tyler-fletcher.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1899445,
+    "name": "Tynan Thompson",
+    "team": "Manchester United",
+    "url": "https://img.sofascore.com/api/v1/player/1899445/image",
+    "saved": "tynan-thompson.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 331737,
+    "name": "Youri Tielemans",
+    "team": "Manchester United",
+    "url": "https://img.sofascore.com/api/v1/player/331737/image",
+    "saved": "youri-tielemans.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1542342,
+    "name": "Adam Harrison",
+    "team": "Newcastle United",
+    "url": "https://img.sofascore.com/api/v1/player/1542342/image",
+    "saved": "adam-harrison.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 1899504,
+    "name": "Adedamola Samuel Alabi",
+    "team": "Newcastle United",
+    "url": "https://img.sofascore.com/api/v1/player/1899504/image",
+    "saved": "adedamola-samuel-alabi.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1425207,
+    "name": "Aidan Harris",
+    "team": "Newcastle United",
+    "url": "https://img.sofascore.com/api/v1/player/1425207/image",
+    "saved": "aidan-harris.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 1868591,
+    "name": "Aladji Bamba",
+    "team": "Newcastle United",
+    "url": "https://img.sofascore.com/api/v1/player/1868591/image",
+    "saved": "aladji-bamba.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1125214,
+    "name": "Alex Murphy",
+    "team": "Newcastle United",
+    "url": "https://img.sofascore.com/api/v1/player/1125214/image",
+    "saved": "alex-murphy.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1402916,
+    "name": "Alfie Harrison",
+    "team": "Newcastle United",
+    "url": "https://img.sofascore.com/api/v1/player/1402916/image",
+    "saved": "alfie-harrison.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 979232,
+    "name": "Anthony Elanga",
+    "team": "Newcastle United",
+    "url": "https://img.sofascore.com/api/v1/player/979232/image",
+    "saved": "anthony-elanga.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1546058,
+    "name": "Anthony Munda",
+    "team": "Newcastle United",
+    "url": "https://img.sofascore.com/api/v1/player/1546058/image",
+    "saved": "anthony-munda.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 1568123,
+    "name": "Bazoumana Touré",
+    "team": "Newcastle United",
+    "url": "https://img.sofascore.com/api/v1/player/1568123/image",
+    "saved": "bazoumana-tour.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 866469,
+    "name": "Bruno Guimarães",
+    "team": "Newcastle United",
+    "url": "https://img.sofascore.com/api/v1/player/866469/image",
+    "saved": "bruno-guimares.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 99090,
+    "name": "Dan Burn",
+    "team": "Newcastle United",
+    "url": "https://img.sofascore.com/api/v1/player/99090/image",
+    "saved": "dan-burn.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1542343,
+    "name": "Dylan Charlton",
+    "team": "Newcastle United",
+    "url": "https://img.sofascore.com/api/v1/player/1542343/image",
+    "saved": "dylan-charlton.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 1154665,
+    "name": "Ewen Jaouen",
+    "team": "Newcastle United",
+    "url": "https://img.sofascore.com/api/v1/player/1154665/image",
+    "saved": "ewen-jaouen.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 101882,
+    "name": "Fabian Schär",
+    "team": "Newcastle United",
+    "url": "https://img.sofascore.com/api/v1/player/101882/image",
+    "saved": "fabian-schr.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 855647,
+    "name": "Harvey Barnes",
+    "team": "Newcastle United",
+    "url": "https://img.sofascore.com/api/v1/player/855647/image",
+    "saved": "harvey-barnes.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 372336,
+    "name": "Jacob Murphy",
+    "team": "Newcastle United",
+    "url": "https://img.sofascore.com/api/v1/player/372336/image",
+    "saved": "jacob-murphy.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 975937,
+    "name": "Jacob Ramsey",
+    "team": "Newcastle United",
+    "url": "https://img.sofascore.com/api/v1/player/975937/image",
+    "saved": "jacob-ramsey.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 888550,
+    "name": "Joe Willock",
+    "team": "Newcastle United",
+    "url": "https://img.sofascore.com/api/v1/player/888550/image",
+    "saved": "joe-willock.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 560128,
+    "name": "Joelinton",
+    "team": "Newcastle United",
+    "url": "https://img.sofascore.com/api/v1/player/560128/image",
+    "saved": "joelinton.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1479682,
+    "name": "Leo Shahar",
+    "team": "Newcastle United",
+    "url": "https://img.sofascore.com/api/v1/player/1479682/image",
+    "saved": "leo-shahar.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1136730,
+    "name": "Lewis Hall",
+    "team": "Newcastle United",
+    "url": "https://img.sofascore.com/api/v1/player/1136730/image",
+    "saved": "lewis-hall.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1400650,
+    "name": "Lewis Miley",
+    "team": "Newcastle United",
+    "url": "https://img.sofascore.com/api/v1/player/1400650/image",
+    "saved": "lewis-miley.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1014286,
+    "name": "Malick Thiaw",
+    "team": "Newcastle United",
+    "url": "https://img.sofascore.com/api/v1/player/1014286/image",
+    "saved": "malick-thiaw.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 108508,
+    "name": "Mark Gillespie",
+    "team": "Newcastle United",
+    "url": "https://img.sofascore.com/api/v1/player/108508/image",
+    "saved": "mark-gillespie.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 162653,
+    "name": "Nick Pope",
+    "team": "Newcastle United",
+    "url": "https://img.sofascore.com/api/v1/player/162653/image",
+    "saved": "nick-pope.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 980623,
+    "name": "Nick Woltemade",
+    "team": "Newcastle United",
+    "url": "https://img.sofascore.com/api/v1/player/980623/image",
+    "saved": "nick-woltemade.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1501498,
+    "name": "Park Seung-soo",
+    "team": "Newcastle United",
+    "url": "https://img.sofascore.com/api/v1/player/1501498/image",
+    "saved": "park-seung-soo.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 1409097,
+    "name": "Scott Bailey",
+    "team": "Newcastle United",
+    "url": "https://img.sofascore.com/api/v1/player/1409097/image",
+    "saved": "scott-bailey.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 1511675,
+    "name": "Sean Neave",
+    "team": "Newcastle United",
+    "url": "https://img.sofascore.com/api/v1/player/1511675/image",
+    "saved": "sean-neave.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 1859920,
+    "name": "Sean Steur",
+    "team": "Newcastle United",
+    "url": "https://img.sofascore.com/api/v1/player/1859920/image",
+    "saved": "sean-steur.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 910046,
+    "name": "Sven Botman",
+    "team": "Newcastle United",
+    "url": "https://img.sofascore.com/api/v1/player/910046/image",
+    "saved": "sven-botman.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 980634,
+    "name": "Tino Livramento",
+    "team": "Newcastle United",
+    "url": "https://img.sofascore.com/api/v1/player/980634/image",
+    "saved": "tino-livramento.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1492716,
+    "name": "Trevan Sanusi",
+    "team": "Newcastle United",
+    "url": "https://img.sofascore.com/api/v1/player/1492716/image",
+    "saved": "trevan-sanusi.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1646344,
+    "name": "Will Kennedy",
+    "team": "Newcastle United",
+    "url": "https://img.sofascore.com/api/v1/player/1646344/image",
+    "saved": "will-kennedy.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 1122603,
+    "name": "William Osula",
+    "team": "Newcastle United",
+    "url": "https://img.sofascore.com/api/v1/player/1122603/image",
+    "saved": "william-osula.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 805123,
+    "name": "Yoane Wissa",
+    "team": "Newcastle United",
+    "url": "https://img.sofascore.com/api/v1/player/805123/image",
+    "saved": "yoane-wissa.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1500621,
+    "name": "Zane Schreiber",
+    "team": "Newcastle United",
+    "url": "https://img.sofascore.com/api/v1/player/1500621/image",
+    "saved": "zane-schreiber.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 1136419,
+    "name": "Aaron Bott",
+    "team": "Nottingham Forest",
+    "url": "https://img.sofascore.com/api/v1/player/1136419/image",
+    "saved": "aaron-bott.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1566888,
+    "name": "Archie Whitehall",
+    "team": "Nottingham Forest",
+    "url": "https://img.sofascore.com/api/v1/player/1566888/image",
+    "saved": "archie-whitehall.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 954061,
+    "name": "Arnaud Kalimuendo",
+    "team": "Nottingham Forest",
+    "url": "https://img.sofascore.com/api/v1/player/954061/image",
+    "saved": "arnaud-kalimuendo.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 867442,
+    "name": "Callum Hudson Odoi",
+    "team": "Nottingham Forest",
+    "url": "https://img.sofascore.com/api/v1/player/867442/image",
+    "saved": "callum-hudson-odoi.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 50480,
+    "name": "Chris Wood",
+    "team": "Nottingham Forest",
+    "url": "https://img.sofascore.com/api/v1/player/50480/image",
+    "saved": "chris-wood.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 944327,
+    "name": "Dan Ndoye",
+    "team": "Nottingham Forest",
+    "url": "https://img.sofascore.com/api/v1/player/944327/image",
+    "saved": "dan-ndoye.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 963298,
+    "name": "Dilane Bakwa",
+    "team": "Nottingham Forest",
+    "url": "https://img.sofascore.com/api/v1/player/963298/image",
+    "saved": "dilane-bakwa.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1418646,
+    "name": "Eric da Silva Moreira",
+    "team": "Nottingham Forest",
+    "url": "https://img.sofascore.com/api/v1/player/1418646/image",
+    "saved": "eric-da-silva-moreira.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 843754,
+    "name": "Ibrahim Sangaré",
+    "team": "Nottingham Forest",
+    "url": "https://img.sofascore.com/api/v1/player/843754/image",
+    "saved": "ibrahim-sangar.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 981619,
+    "name": "Igor Jesus",
+    "team": "Nottingham Forest",
+    "url": "https://img.sofascore.com/api/v1/player/981619/image",
+    "saved": "igor-jesus.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1170722,
+    "name": "Jair",
+    "team": "Nottingham Forest",
+    "url": "https://img.sofascore.com/api/v1/player/1170722/image",
+    "saved": "jair.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1003334,
+    "name": "James McAtee",
+    "team": "Nottingham Forest",
+    "url": "https://img.sofascore.com/api/v1/player/1003334/image",
+    "saved": "james-mcatee.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1400429,
+    "name": "Jimmy Sinclair",
+    "team": "Nottingham Forest",
+    "url": "https://img.sofascore.com/api/v1/player/1400429/image",
+    "saved": "jimmy-sinclair.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 840103,
+    "name": "John Victor",
+    "team": "Nottingham Forest",
+    "url": "https://img.sofascore.com/api/v1/player/840103/image",
+    "saved": "john-victor.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1141741,
+    "name": "Justin Hanks",
+    "team": "Nottingham Forest",
+    "url": "https://img.sofascore.com/api/v1/player/1141741/image",
+    "saved": "justin-hanks.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1412863,
+    "name": "Keehan Willows",
+    "team": "Nottingham Forest",
+    "url": "https://img.sofascore.com/api/v1/player/1412863/image",
+    "saved": "keehan-willows.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1974360,
+    "name": "Lamin Sillah",
+    "team": "Nottingham Forest",
+    "url": "https://img.sofascore.com/api/v1/player/1974360/image",
+    "saved": "lamin-sillah.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 979144,
+    "name": "Luca Netz",
+    "team": "Nottingham Forest",
+    "url": "https://img.sofascore.com/api/v1/player/979144/image",
+    "saved": "luca-netz.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 78152,
+    "name": "Matz Sels",
+    "team": "Nottingham Forest",
+    "url": "https://img.sofascore.com/api/v1/player/78152/image",
+    "saved": "matz-sels.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 985086,
+    "name": "Morato",
+    "team": "Nottingham Forest",
+    "url": "https://img.sofascore.com/api/v1/player/985086/image",
+    "saved": "morato.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 865912,
+    "name": "Morgan Gibbs-White",
+    "team": "Nottingham Forest",
+    "url": "https://img.sofascore.com/api/v1/player/865912/image",
+    "saved": "morgan-gibbs-white.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1199282,
+    "name": "Murillo",
+    "team": "Nottingham Forest",
+    "url": "https://img.sofascore.com/api/v1/player/1199282/image",
+    "saved": "murillo.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 927356,
+    "name": "Neco Williams",
+    "team": "Nottingham Forest",
+    "url": "https://img.sofascore.com/api/v1/player/927356/image",
+    "saved": "neco-williams.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 871765,
+    "name": "Nicolás Domínguez",
+    "team": "Nottingham Forest",
+    "url": "https://img.sofascore.com/api/v1/player/871765/image",
+    "saved": "nicols-domnguez.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1010220,
+    "name": "Nicolò Savona",
+    "team": "Nottingham Forest",
+    "url": "https://img.sofascore.com/api/v1/player/1010220/image",
+    "saved": "nicol-savona.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 836168,
+    "name": "Nikola Milenković",
+    "team": "Nottingham Forest",
+    "url": "https://img.sofascore.com/api/v1/player/836168/image",
+    "saved": "nikola-milenkovi.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 800417,
+    "name": "Ola Aina",
+    "team": "Nottingham Forest",
+    "url": "https://img.sofascore.com/api/v1/player/800417/image",
+    "saved": "ola-aina.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 892483,
+    "name": "Omar Richards",
+    "team": "Nottingham Forest",
+    "url": "https://img.sofascore.com/api/v1/player/892483/image",
+    "saved": "omar-richards.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1090963,
+    "name": "Omari Hutchinson",
+    "team": "Nottingham Forest",
+    "url": "https://img.sofascore.com/api/v1/player/1090963/image",
+    "saved": "omari-hutchinson.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 846252,
+    "name": "Ryan Yates",
+    "team": "Nottingham Forest",
+    "url": "https://img.sofascore.com/api/v1/player/846252/image",
+    "saved": "ryan-yates.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 359664,
+    "name": "Taiwo Awoniyi",
+    "team": "Nottingham Forest",
+    "url": "https://img.sofascore.com/api/v1/player/359664/image",
+    "saved": "taiwo-awoniyi.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1514870,
+    "name": "Tyler Bindon",
+    "team": "Nottingham Forest",
+    "url": "https://img.sofascore.com/api/v1/player/1514870/image",
+    "saved": "tyler-bindon.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 791079,
+    "name": "Xaver Schlager",
+    "team": "Nottingham Forest",
+    "url": "https://img.sofascore.com/api/v1/player/791079/image",
+    "saved": "xaver-schlager.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1390490,
+    "name": "Zach Abbott",
+    "team": "Nottingham Forest",
+    "url": "https://img.sofascore.com/api/v1/player/1390490/image",
+    "saved": "zach-abbott.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1591094,
+    "name": "Zyan Blake",
+    "team": "Nottingham Forest",
+    "url": "https://img.sofascore.com/api/v1/player/1591094/image",
+    "saved": "zyan-blake.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1000139,
+    "name": "Abdoullah Ba",
+    "team": "Sunderland",
+    "url": "https://img.sofascore.com/api/v1/player/1000139/image",
+    "saved": "abdoullah-ba.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1442017,
+    "name": "Ahmed Abdullahi",
+    "team": "Sunderland",
+    "url": "https://img.sofascore.com/api/v1/player/1442017/image",
+    "saved": "ahmed-abdullahi.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 934228,
+    "name": "Aji Alese",
+    "team": "Sunderland",
+    "url": "https://img.sofascore.com/api/v1/player/934228/image",
+    "saved": "aji-alese.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 247459,
+    "name": "Alan Browne",
+    "team": "Sunderland",
+    "url": "https://img.sofascore.com/api/v1/player/247459/image",
+    "saved": "alan-browne.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 958718,
+    "name": "Anthony Patterson",
+    "team": "Sunderland",
+    "url": "https://img.sofascore.com/api/v1/player/958718/image",
+    "saved": "anthony-patterson.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1899444,
+    "name": "Archie Lightfoot",
+    "team": "Sunderland",
+    "url": "https://img.sofascore.com/api/v1/player/1899444/image",
+    "saved": "archie-lightfoot.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 174975,
+    "name": "Arthur Masuaku",
+    "team": "Sunderland",
+    "url": "https://img.sofascore.com/api/v1/player/174975/image",
+    "saved": "arthur-masuaku.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1798956,
+    "name": "Ben Kindon",
+    "team": "Sunderland",
+    "url": "https://img.sofascore.com/api/v1/player/1798956/image",
+    "saved": "ben-kindon.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 910048,
+    "name": "Brian Brobbey",
+    "team": "Sunderland",
+    "url": "https://img.sofascore.com/api/v1/player/910048/image",
+    "saved": "brian-brobbey.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1899466,
+    "name": "Charlie Dinsdale",
+    "team": "Sunderland",
+    "url": "https://img.sofascore.com/api/v1/player/1899466/image",
+    "saved": "charlie-dinsdale.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1142675,
+    "name": "Chemsdine Talbi",
+    "team": "Sunderland",
+    "url": "https://img.sofascore.com/api/v1/player/1142675/image",
+    "saved": "chemsdine-talbi.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1394089,
+    "name": "Chris Rigg",
+    "team": "Sunderland",
+    "url": "https://img.sofascore.com/api/v1/player/1394089/image",
+    "saved": "chris-rigg.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 958878,
+    "name": "Daniel Ballard",
+    "team": "Sunderland",
+    "url": "https://img.sofascore.com/api/v1/player/958878/image",
+    "saved": "daniel-ballard.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 984014,
+    "name": "Enzo Le Fée",
+    "team": "Sunderland",
+    "url": "https://img.sofascore.com/api/v1/player/984014/image",
+    "saved": "enzo-le-fe.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1899472,
+    "name": "Felix Scott",
+    "team": "Sunderland",
+    "url": "https://img.sofascore.com/api/v1/player/1899472/image",
+    "saved": "felix-scott.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1899473,
+    "name": "Finn Geragusyan",
+    "team": "Sunderland",
+    "url": "https://img.sofascore.com/api/v1/player/1899473/image",
+    "saved": "finn-geragusyan.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 117777,
+    "name": "Granit Xhaka",
+    "team": "Sunderland",
+    "url": "https://img.sofascore.com/api/v1/player/117777/image",
+    "saved": "granit-xhaka.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1128532,
+    "name": "Habib Diarra",
+    "team": "Sunderland",
+    "url": "https://img.sofascore.com/api/v1/player/1128532/image",
+    "saved": "habib-diarra.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1805616,
+    "name": "Jack Whittaker",
+    "team": "Sunderland",
+    "url": "https://img.sofascore.com/api/v1/player/1805616/image",
+    "saved": "jack-whittaker.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1891914,
+    "name": "Jaydon Jones",
+    "team": "Sunderland",
+    "url": "https://img.sofascore.com/api/v1/player/1891914/image",
+    "saved": "jaydon-jones.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1185668,
+    "name": "Jenson Jones",
+    "team": "Sunderland",
+    "url": "https://img.sofascore.com/api/v1/player/1185668/image",
+    "saved": "jenson-jones.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1088897,
+    "name": "Jenson Seelt",
+    "team": "Sunderland",
+    "url": "https://img.sofascore.com/api/v1/player/1088897/image",
+    "saved": "jenson-seelt.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 2138729,
+    "name": "Jocelin Ta Bi",
+    "team": "Sunderland",
+    "url": "https://img.sofascore.com/api/v1/player/2138729/image",
+    "saved": "jocelin-ta-bi.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1097848,
+    "name": "Leo Fuhr Hjelde",
+    "team": "Sunderland",
+    "url": "https://img.sofascore.com/api/v1/player/1097848/image",
+    "saved": "leo-fuhr-hjelde.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 365812,
+    "name": "Luke O'Nien",
+    "team": "Sunderland",
+    "url": "https://img.sofascore.com/api/v1/player/365812/image",
+    "saved": "luke-onien.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1115751,
+    "name": "Luís Semedo",
+    "team": "Sunderland",
+    "url": "https://img.sofascore.com/api/v1/player/1115751/image",
+    "saved": "lus-semedo.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1099795,
+    "name": "Melker Ellborg",
+    "team": "Sunderland",
+    "url": "https://img.sofascore.com/api/v1/player/1099795/image",
+    "saved": "melker-ellborg.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1116571,
+    "name": "Nilson Angulo",
+    "team": "Sunderland",
+    "url": "https://img.sofascore.com/api/v1/player/1116571/image",
+    "saved": "nilson-angulo.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1171539,
+    "name": "Noah Sadiki",
+    "team": "Sunderland",
+    "url": "https://img.sofascore.com/api/v1/player/1171539/image",
+    "saved": "noah-sadiki.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 780014,
+    "name": "Nordi Mukiele",
+    "team": "Sunderland",
+    "url": "https://img.sofascore.com/api/v1/player/780014/image",
+    "saved": "nordi-mukiele.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 805137,
+    "name": "Omar Alderete",
+    "team": "Sunderland",
+    "url": "https://img.sofascore.com/api/v1/player/805137/image",
+    "saved": "omar-alderete.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 831424,
+    "name": "Reinildo Mandava",
+    "team": "Sunderland",
+    "url": "https://img.sofascore.com/api/v1/player/831424/image",
+    "saved": "reinildo-mandava.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1012928,
+    "name": "Robin Roefs",
+    "team": "Sunderland",
+    "url": "https://img.sofascore.com/api/v1/player/1012928/image",
+    "saved": "robin-roefs.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1094440,
+    "name": "Romaine Mundle",
+    "team": "Sunderland",
+    "url": "https://img.sofascore.com/api/v1/player/1094440/image",
+    "saved": "romaine-mundle.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1110842,
+    "name": "Simon Adingra",
+    "team": "Sunderland",
+    "url": "https://img.sofascore.com/api/v1/player/1110842/image",
+    "saved": "simon-adingra.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 95461,
+    "name": "Simon Moore",
+    "team": "Sunderland",
+    "url": "https://img.sofascore.com/api/v1/player/95461/image",
+    "saved": "simon-moore.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 128587,
+    "name": "Thomas Meunier",
+    "team": "Sunderland",
+    "url": "https://img.sofascore.com/api/v1/player/128587/image",
+    "saved": "thomas-meunier.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1432254,
+    "name": "Timur Tuterov",
+    "team": "Sunderland",
+    "url": "https://img.sofascore.com/api/v1/player/1432254/image",
+    "saved": "timur-tuterov.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 2029595,
+    "name": "Tom Proctor",
+    "team": "Sunderland",
+    "url": "https://img.sofascore.com/api/v1/player/2029595/image",
+    "saved": "tom-proctor.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 989034,
+    "name": "Trai Hume",
+    "team": "Sunderland",
+    "url": "https://img.sofascore.com/api/v1/player/989034/image",
+    "saved": "trai-hume.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1798959,
+    "name": "Trey Samuel Ogunsuyi",
+    "team": "Sunderland",
+    "url": "https://img.sofascore.com/api/v1/player/1798959/image",
+    "saved": "trey-samuel-ogunsuyi.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 877980,
+    "name": "Wilson Isidor",
+    "team": "Sunderland",
+    "url": "https://img.sofascore.com/api/v1/player/877980/image",
+    "saved": "wilson-isidor.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1177610,
+    "name": "Alfie Dorrington",
+    "team": "Tottenham Hotspur",
+    "url": "https://img.sofascore.com/api/v1/player/1177610/image",
+    "saved": "alfie-dorrington.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 262911,
+    "name": "Andy Robertson",
+    "team": "Tottenham Hotspur",
+    "url": "https://img.sofascore.com/api/v1/player/262911/image",
+    "saved": "andy-robertson.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1031251,
+    "name": "Antonín Kinský",
+    "team": "Tottenham Hotspur",
+    "url": "https://img.sofascore.com/api/v1/player/1031251/image",
+    "saved": "antonn-kinsk.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1142335,
+    "name": "Archie Gray",
+    "team": "Tottenham Hotspur",
+    "url": "https://img.sofascore.com/api/v1/player/1142335/image",
+    "saved": "archie-gray.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1134744,
+    "name": "Ashley Phillips",
+    "team": "Tottenham Hotspur",
+    "url": "https://img.sofascore.com/api/v1/player/1134744/image",
+    "saved": "ashley-phillips.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 94758,
+    "name": "Ben Davies",
+    "team": "Tottenham Hotspur",
+    "url": "https://img.sofascore.com/api/v1/player/94758/image",
+    "saved": "ben-davies.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 859896,
+    "name": "Brandon Austin",
+    "team": "Tottenham Hotspur",
+    "url": "https://img.sofascore.com/api/v1/player/859896/image",
+    "saved": "brandon-austin.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1403190,
+    "name": "Callum Olusesi",
+    "team": "Tottenham Hotspur",
+    "url": "https://img.sofascore.com/api/v1/player/1403190/image",
+    "saved": "callum-olusesi.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 904970,
+    "name": "Conor Gallagher",
+    "team": "Tottenham Hotspur",
+    "url": "https://img.sofascore.com/api/v1/player/904970/image",
+    "saved": "conor-gallagher.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 829932,
+    "name": "Cristian Romero",
+    "team": "Tottenham Hotspur",
+    "url": "https://img.sofascore.com/api/v1/player/829932/image",
+    "saved": "cristian-romero.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 998772,
+    "name": "Dane Scarlett",
+    "team": "Tottenham Hotspur",
+    "url": "https://img.sofascore.com/api/v1/player/998772/image",
+    "saved": "dane-scarlett.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 928124,
+    "name": "Dejan Kulusevski",
+    "team": "Tottenham Hotspur",
+    "url": "https://img.sofascore.com/api/v1/player/928124/image",
+    "saved": "dejan-kulusevski.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 983572,
+    "name": "Destiny Udogie",
+    "team": "Tottenham Hotspur",
+    "url": "https://img.sofascore.com/api/v1/player/983572/image",
+    "saved": "destiny-udogie.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 945798,
+    "name": "Djed Spence",
+    "team": "Tottenham Hotspur",
+    "url": "https://img.sofascore.com/api/v1/player/945798/image",
+    "saved": "djed-spence.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 361420,
+    "name": "Dominic Solanke",
+    "team": "Tottenham Hotspur",
+    "url": "https://img.sofascore.com/api/v1/player/361420/image",
+    "saved": "dominic-solanke.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1397711,
+    "name": "George Abbott",
+    "team": "Tottenham Hotspur",
+    "url": "https://img.sofascore.com/api/v1/player/1397711/image",
+    "saved": "george-abbott.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 553606,
+    "name": "Guglielmo Vicario",
+    "team": "Tottenham Hotspur",
+    "url": "https://img.sofascore.com/api/v1/player/553606/image",
+    "saved": "guglielmo-vicario.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 356398,
+    "name": "James Maddison",
+    "team": "Tottenham Hotspur",
+    "url": "https://img.sofascore.com/api/v1/player/356398/image",
+    "saved": "james-maddison.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1403130,
+    "name": "James Rowswell",
+    "team": "Tottenham Hotspur",
+    "url": "https://img.sofascore.com/api/v1/player/1403130/image",
+    "saved": "james-rowswell.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1150934,
+    "name": "Jamie Donley",
+    "team": "Tottenham Hotspur",
+    "url": "https://img.sofascore.com/api/v1/player/1150934/image",
+    "saved": "jamie-donley.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 962012,
+    "name": "Jan Paul van Hecke",
+    "team": "Tottenham Hotspur",
+    "url": "https://img.sofascore.com/api/v1/player/962012/image",
+    "saved": "jan-paul-van-hecke.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1913038,
+    "name": "Jun'ai Byfield",
+    "team": "Tottenham Hotspur",
+    "url": "https://img.sofascore.com/api/v1/player/1913038/image",
+    "saved": "junai-byfield.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 794953,
+    "name": "Kevin Danso",
+    "team": "Tottenham Hotspur",
+    "url": "https://img.sofascore.com/api/v1/player/794953/image",
+    "saved": "kevin-danso.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1144143,
+    "name": "Kota Takai",
+    "team": "Tottenham Hotspur",
+    "url": "https://img.sofascore.com/api/v1/player/1144143/image",
+    "saved": "kota-takai.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1471591,
+    "name": "Luca Williams-Barnett",
+    "team": "Tottenham Hotspur",
+    "url": "https://img.sofascore.com/api/v1/player/1471591/image",
+    "saved": "luca-williams-barnett.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1391251,
+    "name": "Lucas Bergvall",
+    "team": "Tottenham Hotspur",
+    "url": "https://img.sofascore.com/api/v1/player/1391251/image",
+    "saved": "lucas-bergvall.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 862223,
+    "name": "Manor Solomon",
+    "team": "Tottenham Hotspur",
+    "url": "https://img.sofascore.com/api/v1/player/862223/image",
+    "saved": "manor-solomon.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 830659,
+    "name": "Marcos Senesi",
+    "team": "Tottenham Hotspur",
+    "url": "https://img.sofascore.com/api/v1/player/830659/image",
+    "saved": "marcos-senesi.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 42209,
+    "name": "Martin Dúbravka",
+    "team": "Tottenham Hotspur",
+    "url": "https://img.sofascore.com/api/v1/player/42209/image",
+    "saved": "martin-dbravka.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 1142562,
+    "name": "Mateus Fernandes",
+    "team": "Tottenham Hotspur",
+    "url": "https://img.sofascore.com/api/v1/player/1142562/image",
+    "saved": "mateus-fernandes.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1048888,
+    "name": "Mathys Tel",
+    "team": "Tottenham Hotspur",
+    "url": "https://img.sofascore.com/api/v1/player/1048888/image",
+    "saved": "mathys-tel.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 998247,
+    "name": "Micky van de Ven",
+    "team": "Tottenham Hotspur",
+    "url": "https://img.sofascore.com/api/v1/player/998247/image",
+    "saved": "micky-van-de-ven.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1403192,
+    "name": "Mikey Moore",
+    "team": "Tottenham Hotspur",
+    "url": "https://img.sofascore.com/api/v1/player/1403192/image",
+    "saved": "mikey-moore.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 905163,
+    "name": "Mohammed Kudus",
+    "team": "Tottenham Hotspur",
+    "url": "https://img.sofascore.com/api/v1/player/905163/image",
+    "saved": "mohammed-kudus.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1002711,
+    "name": "Pape Matar Sarr",
+    "team": "Tottenham Hotspur",
+    "url": "https://img.sofascore.com/api/v1/player/1002711/image",
+    "saved": "pape-matar-sarr.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 913654,
+    "name": "Pedro Porro",
+    "team": "Tottenham Hotspur",
+    "url": "https://img.sofascore.com/api/v1/player/913654/image",
+    "saved": "pedro-porro.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 840217,
+    "name": "Richarlison",
+    "team": "Tottenham Hotspur",
+    "url": "https://img.sofascore.com/api/v1/player/840217/image",
+    "saved": "richarlison.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1150948,
+    "name": "Rio Kyerematen",
+    "team": "Tottenham Hotspur",
+    "url": "https://img.sofascore.com/api/v1/player/1150948/image",
+    "saved": "rio-kyerematen.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 791190,
+    "name": "Rodrigo Bentancur",
+    "team": "Tottenham Hotspur",
+    "url": "https://img.sofascore.com/api/v1/player/791190/image",
+    "saved": "rodrigo-bentancur.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 892673,
+    "name": "Sandro Tonali",
+    "team": "Tottenham Hotspur",
+    "url": "https://img.sofascore.com/api/v1/player/892673/image",
+    "saved": "sandro-tonali.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1482340,
+    "name": "Souza",
+    "team": "Tottenham Hotspur",
+    "url": "https://img.sofascore.com/api/v1/player/1482340/image",
+    "saved": "souza.png",
+    "status": "ok"
+  },
+  {
+    "playerId": 1403148,
+    "name": "Tyrese Hall",
+    "team": "Tottenham Hotspur",
+    "url": "https://img.sofascore.com/api/v1/player/1403148/image",
+    "saved": "tyrese-hall.jpg",
+    "status": "ok"
+  },
+  {
+    "playerId": 1142679,
+    "name": "Wilson Odobert",
+    "team": "Tottenham Hotspur",
+    "url": "https://img.sofascore.com/api/v1/player/1142679/image",
+    "saved": "wilson-odobert.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 997183,
+    "name": "Xavi Simons",
+    "team": "Tottenham Hotspur",
+    "url": "https://img.sofascore.com/api/v1/player/997183/image",
+    "saved": "xavi-simons.webp",
+    "status": "ok"
+  },
+  {
+    "playerId": 1500794,
+    "name": "Yang Min-hyeok",
+    "team": "Tottenham Hotspur",
+    "url": "https://img.sofascore.com/api/v1/player/1500794/image",
+    "saved": "yang-min-hyeok.webp",
+    "status": "ok"
+  }
+]
